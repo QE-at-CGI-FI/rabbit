@@ -92,6 +92,14 @@ def test_nonzero_exit_maps_to_500_with_stderr(client, fake_run):
     assert r.json() == {"detail": "boom"}
 
 
+def test_script_killed_by_signal_maps_to_500_with_stderr(client, fake_run):
+    # A process killed by a signal (OOM killer, SIGKILL) has a negative return code.
+    fake_run.result = SimpleNamespace(returncode=-9, stdout="", stderr="Killed\n")
+    r = client.get("/compute/5")
+    assert r.status_code == 500
+    assert r.json() == {"detail": "Killed"}
+
+
 def test_non_numeric_stdout_gives_500(client, fake_run):
     fake_run.result.stdout = "not a number"
     assert client.get("/compute/5").status_code == 500

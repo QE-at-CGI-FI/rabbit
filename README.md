@@ -187,7 +187,9 @@ mutation/run.sh rabbit_service     # one target (configs in mutation/*.toml)
 | --- | --- | --- | --- |
 | `rabbit_service.py` | `unit-tests/` | 44 | ~3 min |
 | `main.py` | `unit-tests/` (`test_main.py` stubs the compute service) | 50 | ~1.5 min |
-| `rabbit.py` | `unit-tests/` | 544 | |
+| `rabbit.py` | `unit-tests/` | 544 | ~30 min |
+
+Current survivors: none in `main.py` or `rabbit_service.py`. Eleven in `rabbit.py`, all equivalent (same output for every input tried). The obfuscation computes indexes and lengths in ways that tolerate small changes. For example, `zip()` drops a list's extra copies, `78 + 1`, `78 | 1` and `78 ^ 1` are all 79, and `len(argv) > 1` equals `!= 1`.
 
 Reports are written to `mutation/reports/<target>.txt`, with an HTML version alongside that is not committed. Each report lists every mutant with its outcome; search for `SURVIVED`. The copy includes files you haven't committed yet, so new tests count right away.
 

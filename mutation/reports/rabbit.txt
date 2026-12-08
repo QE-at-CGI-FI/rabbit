@@ -1,0 +1,1635 @@
+[job-id] 619db78a351a496fab64419ac12edb89
+rabbit.py core/ReplaceBinaryOperator_Add_Sub 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] b4b4259cca7845c193623e6a4c779a05
+rabbit.py core/ReplaceBinaryOperator_Add_Sub 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 3f6480cbdcf040b1a0ffb3430dd47199
+rabbit.py core/ReplaceBinaryOperator_Add_Sub 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 9ce4b7a3a9cb44e3bcb4ab23d865f716
+rabbit.py core/ReplaceBinaryOperator_Add_Sub 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] e4d7d9963cc24476827ffc23d9d43e34
+rabbit.py core/ReplaceBinaryOperator_Add_Sub 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 79db2cbef68a4fb08835508d0bcb63b5
+rabbit.py core/ReplaceBinaryOperator_Add_Sub 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 8fe7216d76db43abbca0793ef5a828b8
+rabbit.py core/ReplaceBinaryOperator_Add_Sub 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] c1b7f8143d874c11b7789ac1523fde5a
+rabbit.py core/ReplaceBinaryOperator_Add_Sub 7
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 4f8fd8404c4d42aa97101da2a99169ba
+rabbit.py core/ReplaceBinaryOperator_Add_Sub 8
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 283171511b5c4457a8be1244ef542c80
+rabbit.py core/ReplaceBinaryOperator_Add_Sub 9
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] eba8ee54cffa4d79aa57a59bc90e9e54
+rabbit.py core/ReplaceBinaryOperator_Add_Mul 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] d7a138ce79724da8bee17c7d594af0a9
+rabbit.py core/ReplaceBinaryOperator_Add_Mul 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 3ce4b2ff335c4d62ad106b35c57a7b27
+rabbit.py core/ReplaceBinaryOperator_Add_Mul 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] c2c55723900741b9b4f75af9f93c50a6
+rabbit.py core/ReplaceBinaryOperator_Add_Mul 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 6af5c62d18994d1f8d7fedf5d2a7aee4
+rabbit.py core/ReplaceBinaryOperator_Add_Mul 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 061bb871850f42ef8d804c0c49330447
+rabbit.py core/ReplaceBinaryOperator_Add_Mul 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 54edbfddf46f4609a94a0dc0115dd4af
+rabbit.py core/ReplaceBinaryOperator_Add_Mul 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] fabb4d1e1b5b4ff2943363288f91ea1a
+rabbit.py core/ReplaceBinaryOperator_Add_Mul 7
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 8f64a180e49746a89402c4eb359c366d
+rabbit.py core/ReplaceBinaryOperator_Add_Mul 8
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] cee24e77357a4db09a4bb0a4c7fab59e
+rabbit.py core/ReplaceBinaryOperator_Add_Mul 9
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] bf9bfa4f2a464ea8b63227db8664a495
+rabbit.py core/ReplaceBinaryOperator_Add_Div 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 2d1d59ab363145d19dbdb017a7f7e166
+rabbit.py core/ReplaceBinaryOperator_Add_Div 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 7adcdf14d6424690b74620b0532433ee
+rabbit.py core/ReplaceBinaryOperator_Add_Div 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 60cf1ab36e9e47ee94f8aee131f94dba
+rabbit.py core/ReplaceBinaryOperator_Add_Div 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 2caf1069b4fa4140aae307f913cdc749
+rabbit.py core/ReplaceBinaryOperator_Add_Div 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 0d166a95906941aea0ead31a18065209
+rabbit.py core/ReplaceBinaryOperator_Add_Div 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 05d6bdb4e12048439a241cbda3e2f728
+rabbit.py core/ReplaceBinaryOperator_Add_Div 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] cad1cd7b07d040fd81c8b8c8ee2dd811
+rabbit.py core/ReplaceBinaryOperator_Add_Div 7
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] a2aef63ec2664a17b9accf57a9579661
+rabbit.py core/ReplaceBinaryOperator_Add_Div 8
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] fe7fffb510054866b69aaafad3e5cc20
+rabbit.py core/ReplaceBinaryOperator_Add_Div 9
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] e11b01580a8543faa655c2157a760fca
+rabbit.py core/ReplaceBinaryOperator_Add_FloorDiv 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] ee9511ed95ed49b49ea452f58ba47fbd
+rabbit.py core/ReplaceBinaryOperator_Add_FloorDiv 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 3cc8023dfba14d41b225e16dd57e8a7e
+rabbit.py core/ReplaceBinaryOperator_Add_FloorDiv 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] ef08d2b1a4dd4c54b03d2bd385af2f1d
+rabbit.py core/ReplaceBinaryOperator_Add_FloorDiv 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] df84010a5cc64f1fa10c1df0605a7447
+rabbit.py core/ReplaceBinaryOperator_Add_FloorDiv 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 39b402b73e6a4fb395162f0747f2347a
+rabbit.py core/ReplaceBinaryOperator_Add_FloorDiv 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 79f24457c78046d9814ea59d6be28999
+rabbit.py core/ReplaceBinaryOperator_Add_FloorDiv 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 3f857fe855b94c7d96006b07a8d45452
+rabbit.py core/ReplaceBinaryOperator_Add_FloorDiv 7
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 6edc6c3d9c1148deb8da951e23649fa9
+rabbit.py core/ReplaceBinaryOperator_Add_FloorDiv 8
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 75fca754576b46659f4bdc7e39a72b4e
+rabbit.py core/ReplaceBinaryOperator_Add_FloorDiv 9
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 7751ded35e9145cba7cbab352fda4536
+rabbit.py core/ReplaceBinaryOperator_Add_Mod 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 1fc92c393eca46718c3a44af12136ed3
+rabbit.py core/ReplaceBinaryOperator_Add_Mod 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] ed26db02a87d4dbab556fae2bb94dd8e
+rabbit.py core/ReplaceBinaryOperator_Add_Mod 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 494475adab984c4aa18f018acfd81f09
+rabbit.py core/ReplaceBinaryOperator_Add_Mod 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] daade434373840d891272daf16bd2b66
+rabbit.py core/ReplaceBinaryOperator_Add_Mod 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 133089547cfd41cc98141ef7049e7b79
+rabbit.py core/ReplaceBinaryOperator_Add_Mod 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 052dcaefc99e41c9b4c0fe466ed25e8c
+rabbit.py core/ReplaceBinaryOperator_Add_Mod 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 71131e73180c44fb8f79420210a84255
+rabbit.py core/ReplaceBinaryOperator_Add_Mod 7
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] b289a4b8dc744db6ace20d9c2c8c102f
+rabbit.py core/ReplaceBinaryOperator_Add_Mod 8
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] a0f8a0f37cab4d5cbf45802c728caa9b
+rabbit.py core/ReplaceBinaryOperator_Add_Mod 9
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] bff996d589384c9faf891926174dcda3
+rabbit.py core/ReplaceBinaryOperator_Add_Pow 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 26a05f46b31c4bf88bfea55584f08884
+rabbit.py core/ReplaceBinaryOperator_Add_Pow 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 2917c4dd35b848b5977a334ed7174fe1
+rabbit.py core/ReplaceBinaryOperator_Add_Pow 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] e08d92affde74dfcb2fd15f38d362aeb
+rabbit.py core/ReplaceBinaryOperator_Add_Pow 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 6cab88d0424040549b223e37e77a07d7
+rabbit.py core/ReplaceBinaryOperator_Add_Pow 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 3da56bc8dee4483abd8c76d149326cda
+rabbit.py core/ReplaceBinaryOperator_Add_Pow 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 2e47d47af1c74e18ad25fd7414ab41ed
+rabbit.py core/ReplaceBinaryOperator_Add_Pow 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 70c738767e8c44f6a22178b3cf1bbb01
+rabbit.py core/ReplaceBinaryOperator_Add_Pow 7
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 0f42f45757bd45fab8aa2ac1d33d9f1f
+rabbit.py core/ReplaceBinaryOperator_Add_Pow 8
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] f90042219f0d486d85da186c5c872249
+rabbit.py core/ReplaceBinaryOperator_Add_Pow 9
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 6676cda7a09f41ec938b86f4aec7a7d0
+rabbit.py core/ReplaceBinaryOperator_Add_RShift 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] ce5dc0386a3f4d5f88292cf74cde52f7
+rabbit.py core/ReplaceBinaryOperator_Add_RShift 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] edbad2950cf0449389da18d769991ac2
+rabbit.py core/ReplaceBinaryOperator_Add_RShift 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] b278562d0127450d8fb1446b8bfc43c0
+rabbit.py core/ReplaceBinaryOperator_Add_RShift 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 01a61eb75b8f4626875a7747091306cf
+rabbit.py core/ReplaceBinaryOperator_Add_RShift 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 9f0d077c114c44c4a4a58ab9af477fb8
+rabbit.py core/ReplaceBinaryOperator_Add_RShift 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 1af9fc17a25c4f57b58cb5b08fbe1897
+rabbit.py core/ReplaceBinaryOperator_Add_RShift 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] c99c1b3a56f542c39123e61e0c72973f
+rabbit.py core/ReplaceBinaryOperator_Add_RShift 7
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 29b34e4c8e50478783c3713226496711
+rabbit.py core/ReplaceBinaryOperator_Add_RShift 8
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 8a0c2d8c5aa54767879e8ddb996a6eb9
+rabbit.py core/ReplaceBinaryOperator_Add_RShift 9
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] d4cc0c41c08043ea8bc48b37168b9f4c
+rabbit.py core/ReplaceBinaryOperator_Add_LShift 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 8afe475355a3443397bcf491bfb92e88
+rabbit.py core/ReplaceBinaryOperator_Add_LShift 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 9d693f0d2ff1470aba5aeda7ee69fc27
+rabbit.py core/ReplaceBinaryOperator_Add_LShift 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] afe01817c83840f695df815ada4482a2
+rabbit.py core/ReplaceBinaryOperator_Add_LShift 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 7d7179037a8742699ce84da295434ece
+rabbit.py core/ReplaceBinaryOperator_Add_LShift 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 2a490893d58345d0965e91ac4f959490
+rabbit.py core/ReplaceBinaryOperator_Add_LShift 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] f752e56c35a848dfba53d0922607af3f
+rabbit.py core/ReplaceBinaryOperator_Add_LShift 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] c5e72b2b27404185a4d41d58a766c78b
+rabbit.py core/ReplaceBinaryOperator_Add_LShift 7
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] cdb1b8a756004dff8c936d17ef4acfd5
+rabbit.py core/ReplaceBinaryOperator_Add_LShift 8
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 72551bee9bc6411daaac8a8d9515993d
+rabbit.py core/ReplaceBinaryOperator_Add_LShift 9
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 4f23e02d62aa459097072d70daf62ba2
+rabbit.py core/ReplaceBinaryOperator_Add_BitOr 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] b25b5d48a6e142d0a8405f19f20a43c1
+rabbit.py core/ReplaceBinaryOperator_Add_BitOr 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] b8c50ce4b27e46568e2eff9c7c514598
+rabbit.py core/ReplaceBinaryOperator_Add_BitOr 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
+[job-id] 0075e2b460a54939a81321e9f5b9d247
+rabbit.py core/ReplaceBinaryOperator_Add_BitOr 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
+[job-id] 56a1e64e5b4e47e59d89c2ed302c1398
+rabbit.py core/ReplaceBinaryOperator_Add_BitOr 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 104eedc4ae0842b99a3fa8b0ebc35283
+rabbit.py core/ReplaceBinaryOperator_Add_BitOr 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
+[job-id] 3400578068c64cb3b93fd7a8441772a5
+rabbit.py core/ReplaceBinaryOperator_Add_BitOr 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
+[job-id] b75cfd4ad25548edadaa916f4a6f8486
+rabbit.py core/ReplaceBinaryOperator_Add_BitOr 7
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 18d0739314274a308488ec2882562635
+rabbit.py core/ReplaceBinaryOperator_Add_BitOr 8
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 084d5e733e424e80becc8006d8643c87
+rabbit.py core/ReplaceBinaryOperator_Add_BitOr 9
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 373b8092a0814a70bea0aa981a432477
+rabbit.py core/ReplaceBinaryOperator_Add_BitAnd 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 4ecab408f78b45689d8e3efcaec1422c
+rabbit.py core/ReplaceBinaryOperator_Add_BitAnd 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] dcf062fd655c45d7ab056fe6a88850c8
+rabbit.py core/ReplaceBinaryOperator_Add_BitAnd 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 4ba4ab8534844ab4b6941f206391b0a3
+rabbit.py core/ReplaceBinaryOperator_Add_BitAnd 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 52d930432e484771b31d9b95a371ca5b
+rabbit.py core/ReplaceBinaryOperator_Add_BitAnd 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 8939acfef92f41439c4bbe0c71ef7711
+rabbit.py core/ReplaceBinaryOperator_Add_BitAnd 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] c1a23567127a4085842133a7b1fffe2f
+rabbit.py core/ReplaceBinaryOperator_Add_BitAnd 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 3198f26e5488435da45c737335881982
+rabbit.py core/ReplaceBinaryOperator_Add_BitAnd 7
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 6db1231146734ffeacc6ec5e81f39cdc
+rabbit.py core/ReplaceBinaryOperator_Add_BitAnd 8
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] ad1803db31f94fa6b6df43fe4f5117ff
+rabbit.py core/ReplaceBinaryOperator_Add_BitAnd 9
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 4743c1a087d847258c11d991e59fcda4
+rabbit.py core/ReplaceBinaryOperator_Add_BitXor 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 35e7163c29b84a4ea45a12088c5636ee
+rabbit.py core/ReplaceBinaryOperator_Add_BitXor 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 4046d9d087814ee9b25f841c7e0590d8
+rabbit.py core/ReplaceBinaryOperator_Add_BitXor 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
+[job-id] bc1f90f159024caa9c9cbc8ed03f442e
+rabbit.py core/ReplaceBinaryOperator_Add_BitXor 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
+[job-id] 3de348c3a6c4460487108df1a676baf3
+rabbit.py core/ReplaceBinaryOperator_Add_BitXor 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] cf8de2981f474950a52aa12b03cea3cc
+rabbit.py core/ReplaceBinaryOperator_Add_BitXor 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
+[job-id] 727a890df4a04faf8a153bbf0e47394e
+rabbit.py core/ReplaceBinaryOperator_Add_BitXor 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
+[job-id] cc657e2e176345f586f00feaff4748d8
+rabbit.py core/ReplaceBinaryOperator_Add_BitXor 7
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] fa0729be46504542b1789dd69f3b06b3
+rabbit.py core/ReplaceBinaryOperator_Add_BitXor 8
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 602bcaf8ff7c4bab9bedf66ffb372efb
+rabbit.py core/ReplaceBinaryOperator_Add_BitXor 9
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 5f2765c9d4194b5c8692b140f1b7594a
+rabbit.py core/ReplaceBinaryOperator_Sub_Add 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] b52d4ad029944fd7af5affee528fa209
+rabbit.py core/ReplaceBinaryOperator_Sub_Add 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 858061607f62482381d3dccf97d174c2
+rabbit.py core/ReplaceBinaryOperator_Sub_Add 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 73c11e4882e94345ab94108d8f4d6823
+rabbit.py core/ReplaceBinaryOperator_Sub_Add 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] b6d6c73113334cf58a44245f8972438d
+rabbit.py core/ReplaceBinaryOperator_Sub_Add 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 04a664dd29674a70bacd8df1e6354186
+rabbit.py core/ReplaceBinaryOperator_Sub_Add 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 370e7ffe00fb40f79acc1c78ed98aaf4
+rabbit.py core/ReplaceBinaryOperator_Sub_Add 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 3cdd379e49264eed90f5a6b676705b6f
+rabbit.py core/ReplaceBinaryOperator_Sub_Mul 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 4cafe218565b404bb2edab4f656909e9
+rabbit.py core/ReplaceBinaryOperator_Sub_Mul 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 56503386f08a45e99108099add4a45e5
+rabbit.py core/ReplaceBinaryOperator_Sub_Mul 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 9e850e4c64fa47edab611c99c54886e4
+rabbit.py core/ReplaceBinaryOperator_Sub_Mul 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 56da1a65c0da44aeb50a2a62ba8b1734
+rabbit.py core/ReplaceBinaryOperator_Sub_Mul 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] e6a8c81c73764471ad0d91c005ce8f1b
+rabbit.py core/ReplaceBinaryOperator_Sub_Mul 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] ba59cad84a1e4b9bba76eb60e3954a51
+rabbit.py core/ReplaceBinaryOperator_Sub_Mul 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 92296114125646faa69447301ed9f833
+rabbit.py core/ReplaceBinaryOperator_Sub_Div 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] a937dc8715dd40f4899e14735f884343
+rabbit.py core/ReplaceBinaryOperator_Sub_Div 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 61a4004eb0674cca8b0b3fcb4c7b827c
+rabbit.py core/ReplaceBinaryOperator_Sub_Div 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 8abe549316b548a4bdea804fcfbdabea
+rabbit.py core/ReplaceBinaryOperator_Sub_Div 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 00672b0ef8784687b7f911fc09a58edb
+rabbit.py core/ReplaceBinaryOperator_Sub_Div 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] afd57859c3b44fe9a802b74f2579ba72
+rabbit.py core/ReplaceBinaryOperator_Sub_Div 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] ccdccc3d80f54200b3e2ac3e17daf47d
+rabbit.py core/ReplaceBinaryOperator_Sub_Div 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 4b939f04cfa14df189799063745c8fcc
+rabbit.py core/ReplaceBinaryOperator_Sub_FloorDiv 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] c32fec3b1880479397cb08b33d06f9fd
+rabbit.py core/ReplaceBinaryOperator_Sub_FloorDiv 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] aa368d6d386f4be59ae39e859df37ad8
+rabbit.py core/ReplaceBinaryOperator_Sub_FloorDiv 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 8f467ad4a9a14a609685fc910a754348
+rabbit.py core/ReplaceBinaryOperator_Sub_FloorDiv 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] c7ade9a8a9194dcda02537ebd02d1945
+rabbit.py core/ReplaceBinaryOperator_Sub_FloorDiv 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 7bb7f33407f24dcaacfe656fa0c4359a
+rabbit.py core/ReplaceBinaryOperator_Sub_FloorDiv 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 1d65379fd6544e45a0f50df40063d676
+rabbit.py core/ReplaceBinaryOperator_Sub_FloorDiv 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] ab641c56e5584fd9bda808bd0fb80078
+rabbit.py core/ReplaceBinaryOperator_Sub_Mod 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 1bd90a2262834798a004a2ad9a9451bb
+rabbit.py core/ReplaceBinaryOperator_Sub_Mod 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] d3cfee6a9f504e5992c75318486759b1
+rabbit.py core/ReplaceBinaryOperator_Sub_Mod 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 43eb429b84a541ef86b980cbf2963f54
+rabbit.py core/ReplaceBinaryOperator_Sub_Mod 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 401431b0d26a49639c66021082daca5d
+rabbit.py core/ReplaceBinaryOperator_Sub_Mod 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] a59b40eca3b54a20b568f7dceecccb39
+rabbit.py core/ReplaceBinaryOperator_Sub_Mod 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 5655a6e9eb564d49ac34b69cc778dfa1
+rabbit.py core/ReplaceBinaryOperator_Sub_Mod 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 11dd1585d05b497e8489f795d67b3df8
+rabbit.py core/ReplaceBinaryOperator_Sub_Pow 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] f15b60add40b4c14ae3de821133d187f
+rabbit.py core/ReplaceBinaryOperator_Sub_Pow 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 89c78e07f66d45aa8d03431c0bf0188c
+rabbit.py core/ReplaceBinaryOperator_Sub_Pow 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] ab543f5eb62d4950b48d96223c961625
+rabbit.py core/ReplaceBinaryOperator_Sub_Pow 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 3ca175e3a1044c13afa455b4312deedd
+rabbit.py core/ReplaceBinaryOperator_Sub_Pow 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 88d55b2a09e7497fa01bc09973eb24c3
+rabbit.py core/ReplaceBinaryOperator_Sub_Pow 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 931cd42782504bad9db599505c2025c3
+rabbit.py core/ReplaceBinaryOperator_Sub_Pow 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 06c4a31b2a964696b8154c913aee7608
+rabbit.py core/ReplaceBinaryOperator_Sub_RShift 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] e2d57e5b746e4a96bd0e584736a2ee6e
+rabbit.py core/ReplaceBinaryOperator_Sub_RShift 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 04b774d8196c498fbaaee2bdd5034fec
+rabbit.py core/ReplaceBinaryOperator_Sub_RShift 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 47dfb42ef9f94a4aaae74f83cca11e9f
+rabbit.py core/ReplaceBinaryOperator_Sub_RShift 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 70edf8db9749471a84a0166cc6a76f90
+rabbit.py core/ReplaceBinaryOperator_Sub_RShift 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 393a47bb9b8648b9a3576ff453ddc861
+rabbit.py core/ReplaceBinaryOperator_Sub_RShift 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] c2fddfea4472491aa2198cb9839aaaed
+rabbit.py core/ReplaceBinaryOperator_Sub_RShift 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] ba5df5bda27347d7b8d08724c57019d7
+rabbit.py core/ReplaceBinaryOperator_Sub_LShift 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 042540784c4f446fa77e1cb80a5003fd
+rabbit.py core/ReplaceBinaryOperator_Sub_LShift 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 69ee713841f841b4b887193a7466a95e
+rabbit.py core/ReplaceBinaryOperator_Sub_LShift 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 8fa09c5ee8f542b08dcb7e4c535143b0
+rabbit.py core/ReplaceBinaryOperator_Sub_LShift 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 870cc44af96f4fe78db4ed7b42a0c5de
+rabbit.py core/ReplaceBinaryOperator_Sub_LShift 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] d9219c352605482f97f301cfff0b0ade
+rabbit.py core/ReplaceBinaryOperator_Sub_LShift 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] bb939c38f6bf405487898383eda2e997
+rabbit.py core/ReplaceBinaryOperator_Sub_LShift 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 7abed2b47f0d432cacb851078ec9e6e6
+rabbit.py core/ReplaceBinaryOperator_Sub_BitOr 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] cad2a518c7bf4f6f82f3e1cf9b72a086
+rabbit.py core/ReplaceBinaryOperator_Sub_BitOr 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 77b8d79c8809406a97b89e51889d5079
+rabbit.py core/ReplaceBinaryOperator_Sub_BitOr 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] fd734078059746809e6172e14d8783b5
+rabbit.py core/ReplaceBinaryOperator_Sub_BitOr 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 3b7ca1e1ab7e4693b8a266a97d55a762
+rabbit.py core/ReplaceBinaryOperator_Sub_BitOr 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 86f61d4049c845acb4d253501cd238c5
+rabbit.py core/ReplaceBinaryOperator_Sub_BitOr 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 98b7054b83394707b46eee4931ebc16e
+rabbit.py core/ReplaceBinaryOperator_Sub_BitOr 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 25b5c20b6ecc4b678caf70b99c085716
+rabbit.py core/ReplaceBinaryOperator_Sub_BitAnd 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 4f64cc4fc59a493e8e57e30d4f799c41
+rabbit.py core/ReplaceBinaryOperator_Sub_BitAnd 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 8a228af029184e3d82adae7d164f6124
+rabbit.py core/ReplaceBinaryOperator_Sub_BitAnd 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 643b078e8be34fb8ac3e747650bccd72
+rabbit.py core/ReplaceBinaryOperator_Sub_BitAnd 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] db6bbf3c72b2424991b15f18a04afa2f
+rabbit.py core/ReplaceBinaryOperator_Sub_BitAnd 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 756d40d9e317468a8f7fb91bb7540357
+rabbit.py core/ReplaceBinaryOperator_Sub_BitAnd 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 888344115bf8416f9007c6e1b0da158c
+rabbit.py core/ReplaceBinaryOperator_Sub_BitAnd 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 7b3c83b8db5546cca1a249cd36226d3e
+rabbit.py core/ReplaceBinaryOperator_Sub_BitXor 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 1880738bebc64aa393713eef05216d6c
+rabbit.py core/ReplaceBinaryOperator_Sub_BitXor 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 2443d22e1e9d4c02b297385e8a8d46fe
+rabbit.py core/ReplaceBinaryOperator_Sub_BitXor 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] dc2f3facf90a470494f5550d5bdcc14a
+rabbit.py core/ReplaceBinaryOperator_Sub_BitXor 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] eadb25bd1310472d8a2962f640738c66
+rabbit.py core/ReplaceBinaryOperator_Sub_BitXor 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 05777471388a40458c191300f0ae35d9
+rabbit.py core/ReplaceBinaryOperator_Sub_BitXor 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] aeff6a6b870a4c3a86f9dcecc8feab5b
+rabbit.py core/ReplaceBinaryOperator_Sub_BitXor 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 381fbadc83f645a880992073f7fcf318
+rabbit.py core/ReplaceBinaryOperator_Mul_Add 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] d4ebbfb504be42c8914194dc9aea8092
+rabbit.py core/ReplaceBinaryOperator_Mul_Add 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 81318d0e270049d48a2495e774038d6c
+rabbit.py core/ReplaceBinaryOperator_Mul_Add 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 2a0ac98932354b549cccdd0b4be58b5f
+rabbit.py core/ReplaceBinaryOperator_Mul_Add 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] b08384f5bc9143b883f3dad92c3564dc
+rabbit.py core/ReplaceBinaryOperator_Mul_Add 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 90b4ee759f334bb79341fc74de30815b
+rabbit.py core/ReplaceBinaryOperator_Mul_Add 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 17857c8c7d6a4042b0224dd6d331e927
+rabbit.py core/ReplaceBinaryOperator_Mul_Add 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] ce76b6dc99634032befaf6f5e756cfe8
+rabbit.py core/ReplaceBinaryOperator_Mul_Add 7
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] b2e3dee0c1a842dea6a05236b3596714
+rabbit.py core/ReplaceBinaryOperator_Mul_Sub 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 378fb9b4d05342f4aa5e728605bbe4cf
+rabbit.py core/ReplaceBinaryOperator_Mul_Sub 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 59835431215a4a5f8efbba78b68be9fe
+rabbit.py core/ReplaceBinaryOperator_Mul_Sub 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] e95b75b32ad24bfc8b3590a20bd6f355
+rabbit.py core/ReplaceBinaryOperator_Mul_Sub 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 3187a08abce543428117aa84c75a2ced
+rabbit.py core/ReplaceBinaryOperator_Mul_Sub 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 6e9f4c7eaa764158834f62a220ea47ee
+rabbit.py core/ReplaceBinaryOperator_Mul_Sub 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 233e86ba9144429a95dd13800c433d20
+rabbit.py core/ReplaceBinaryOperator_Mul_Sub 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 675d9152bd4f40cba97e6da58126baf0
+rabbit.py core/ReplaceBinaryOperator_Mul_Sub 7
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] b1cbea07375140cf9ed703473e427070
+rabbit.py core/ReplaceBinaryOperator_Mul_Div 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] cbf125774078433b948dbaafbfd24953
+rabbit.py core/ReplaceBinaryOperator_Mul_Div 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 584abf240f2c44e4b1142668d959e0d6
+rabbit.py core/ReplaceBinaryOperator_Mul_Div 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 75aa5001a5f14d13a3fad60619f6ff51
+rabbit.py core/ReplaceBinaryOperator_Mul_Div 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 5a76b31916ec45b5a3f128c41e13272d
+rabbit.py core/ReplaceBinaryOperator_Mul_Div 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 5380f81eeab441b7ac95c3159e051047
+rabbit.py core/ReplaceBinaryOperator_Mul_Div 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 37f6c0bc0fd54f1cbdde33c56503a9d4
+rabbit.py core/ReplaceBinaryOperator_Mul_Div 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] e033f850490a47698d2bc7ecb518136d
+rabbit.py core/ReplaceBinaryOperator_Mul_Div 7
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 879574e12bc14624afcb1a3e3c43dc78
+rabbit.py core/ReplaceBinaryOperator_Mul_FloorDiv 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] bbc5906246c5407dbd1bc48caf7401c9
+rabbit.py core/ReplaceBinaryOperator_Mul_FloorDiv 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 40dd5e4adc5644c0a3fbd1c42591f919
+rabbit.py core/ReplaceBinaryOperator_Mul_FloorDiv 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 04478819dde848d3b2adf9dac90ae50b
+rabbit.py core/ReplaceBinaryOperator_Mul_FloorDiv 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 9d83a6c5769349fc916f1b11ad1d7f7f
+rabbit.py core/ReplaceBinaryOperator_Mul_FloorDiv 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] f91e500e1c6142d9a4997ee075f14327
+rabbit.py core/ReplaceBinaryOperator_Mul_FloorDiv 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 66a3873826ae41b6875e3c83b1a53ee4
+rabbit.py core/ReplaceBinaryOperator_Mul_FloorDiv 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] fd17ee9349d54eabb6b467a12ec83524
+rabbit.py core/ReplaceBinaryOperator_Mul_FloorDiv 7
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 2fa5d7e42c3745e298bd38bd0cd07ad1
+rabbit.py core/ReplaceBinaryOperator_Mul_Mod 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 4a95d36631bd4df6a43175946081e857
+rabbit.py core/ReplaceBinaryOperator_Mul_Mod 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 2d383344c6da47c69b4fc9cfe8e69e9d
+rabbit.py core/ReplaceBinaryOperator_Mul_Mod 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] b73a2943c4594452874d68759bf390a6
+rabbit.py core/ReplaceBinaryOperator_Mul_Mod 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 5ad136dc7aa4490eabbec6f1735f5e76
+rabbit.py core/ReplaceBinaryOperator_Mul_Mod 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 8a6bba4ca001497d954428ea322229aa
+rabbit.py core/ReplaceBinaryOperator_Mul_Mod 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 9abb2cff7b2e4af88ce8bbd87919c935
+rabbit.py core/ReplaceBinaryOperator_Mul_Mod 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] becd2dc6992d4743ae6d376770cc9ef2
+rabbit.py core/ReplaceBinaryOperator_Mul_Mod 7
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 9f01f089ddbe4a10a4ceda72d152358d
+rabbit.py core/ReplaceBinaryOperator_Mul_Pow 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 30bd3f8ebe8a4134bdf8ff558ba362fd
+rabbit.py core/ReplaceBinaryOperator_Mul_Pow 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] b46d97307c4f41338f655dadf6487c7a
+rabbit.py core/ReplaceBinaryOperator_Mul_Pow 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 4833f387fc9c49f0b445c5032d8023e1
+rabbit.py core/ReplaceBinaryOperator_Mul_Pow 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] cbdab0ab4428467292397354f417b270
+rabbit.py core/ReplaceBinaryOperator_Mul_Pow 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 9feeb7d7b72c4691a7795520a91a73e9
+rabbit.py core/ReplaceBinaryOperator_Mul_Pow 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 1bdf5a13575c430ab4d3392e99b4a69f
+rabbit.py core/ReplaceBinaryOperator_Mul_Pow 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] efed5c482ccb40e4abced8e1374682f6
+rabbit.py core/ReplaceBinaryOperator_Mul_Pow 7
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 985eca0b22834bd69e1c01290c392aef
+rabbit.py core/ReplaceBinaryOperator_Mul_RShift 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 745e3ce831454ec4baa2078952c08458
+rabbit.py core/ReplaceBinaryOperator_Mul_RShift 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 67524bcd15d841748bf79a1946f69405
+rabbit.py core/ReplaceBinaryOperator_Mul_RShift 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 4dbc307a9d394a278419407a049814c8
+rabbit.py core/ReplaceBinaryOperator_Mul_RShift 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 2b984fddceb94d57bad0fc1201dd612e
+rabbit.py core/ReplaceBinaryOperator_Mul_RShift 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] fff9468003b74426ba29bacd45d1a153
+rabbit.py core/ReplaceBinaryOperator_Mul_RShift 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] b95e672034f94e7ea769b6b8ea4f0f7e
+rabbit.py core/ReplaceBinaryOperator_Mul_RShift 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 8956d9696b8c4b998a7d475c9e66306f
+rabbit.py core/ReplaceBinaryOperator_Mul_RShift 7
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] d1776869e65043d3830ca569ccd3012b
+rabbit.py core/ReplaceBinaryOperator_Mul_LShift 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] eb3dfe47c3c4485c9c5f47429b1b4627
+rabbit.py core/ReplaceBinaryOperator_Mul_LShift 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] facc752966c1470d91a826036f6ad3f0
+rabbit.py core/ReplaceBinaryOperator_Mul_LShift 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] ef067c73a3664a468b03e04e8a846420
+rabbit.py core/ReplaceBinaryOperator_Mul_LShift 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 16d59036683d4f51b6322a5ea8159ec6
+rabbit.py core/ReplaceBinaryOperator_Mul_LShift 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] c0497a4dbc3246a2b03fce9862dc1c17
+rabbit.py core/ReplaceBinaryOperator_Mul_LShift 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 5d3f4df1daaa4b798cdb8f931a5339f4
+rabbit.py core/ReplaceBinaryOperator_Mul_LShift 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 0b983563193e4afc874996b346a3e0e4
+rabbit.py core/ReplaceBinaryOperator_Mul_LShift 7
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 251b4280e1244911a153959569b0b7da
+rabbit.py core/ReplaceBinaryOperator_Mul_BitOr 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 5eb8b30dbb2b4e718e8beec4919cdc8d
+rabbit.py core/ReplaceBinaryOperator_Mul_BitOr 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 1806cffce0b64b13b8280596b2137213
+rabbit.py core/ReplaceBinaryOperator_Mul_BitOr 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 36d541751c9c4d4293ad3ea57ca6c5ca
+rabbit.py core/ReplaceBinaryOperator_Mul_BitOr 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 44a559d697a8489d9071ebe2f0395cfc
+rabbit.py core/ReplaceBinaryOperator_Mul_BitOr 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 19d4e4fbb8f6453ca87871552cbd9203
+rabbit.py core/ReplaceBinaryOperator_Mul_BitOr 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 64d097c9a1254aa289127718e2c7f5e9
+rabbit.py core/ReplaceBinaryOperator_Mul_BitOr 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 48ec587239e94886b675f047e1a0f8ed
+rabbit.py core/ReplaceBinaryOperator_Mul_BitOr 7
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 9a422a1213d546dcab375c9ac9e1932c
+rabbit.py core/ReplaceBinaryOperator_Mul_BitAnd 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 9b55829a61df4dc1b8732b7113b14e8c
+rabbit.py core/ReplaceBinaryOperator_Mul_BitAnd 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 8882441422cc4b069658921369025da3
+rabbit.py core/ReplaceBinaryOperator_Mul_BitAnd 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 0abb55b72b0f4d2db26a7cfdddbe473d
+rabbit.py core/ReplaceBinaryOperator_Mul_BitAnd 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] ea054039eef5439a9a0a302d38b9a6c3
+rabbit.py core/ReplaceBinaryOperator_Mul_BitAnd 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 38aa760087d6403c99dc1bd62aa2001b
+rabbit.py core/ReplaceBinaryOperator_Mul_BitAnd 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 8271b6a54e1145999a654e85fdc789cf
+rabbit.py core/ReplaceBinaryOperator_Mul_BitAnd 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 98c010d75d054652b505958ee6350da8
+rabbit.py core/ReplaceBinaryOperator_Mul_BitAnd 7
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 4625766218a040e59ca76a250abec8af
+rabbit.py core/ReplaceBinaryOperator_Mul_BitXor 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] c69812785e2d453297865f1b94e7c5ce
+rabbit.py core/ReplaceBinaryOperator_Mul_BitXor 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 96714383e5e74ade8f908e49c58c855a
+rabbit.py core/ReplaceBinaryOperator_Mul_BitXor 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] a1703ccd9cfc4692a1777e2a20b59359
+rabbit.py core/ReplaceBinaryOperator_Mul_BitXor 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 9ec1fcb660134e9aab6163b694f30c1f
+rabbit.py core/ReplaceBinaryOperator_Mul_BitXor 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 84d2234feeaa4c8681a358b0cc5473c7
+rabbit.py core/ReplaceBinaryOperator_Mul_BitXor 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 810cdee554d5423fb1b66f73369a8ff4
+rabbit.py core/ReplaceBinaryOperator_Mul_BitXor 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] c2725f1092ce4685b16623c5e070cfb4
+rabbit.py core/ReplaceBinaryOperator_Mul_BitXor 7
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] f3115a95267e495fa4e87f437fc15d58
+rabbit.py core/ReplaceBinaryOperator_Div_Add 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 1d68cdf5e52045b4a781a61ef44c5a0c
+rabbit.py core/ReplaceBinaryOperator_Div_Add 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 9a311a577444434ea4b399e0936c05d8
+rabbit.py core/ReplaceBinaryOperator_Div_Add 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 28804f58ab3d41b5935c9ef9f114eab8
+rabbit.py core/ReplaceBinaryOperator_Div_Sub 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 930f0c45b3ed449e88f2912f23a6f1f2
+rabbit.py core/ReplaceBinaryOperator_Div_Sub 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 27a56536923d4ec298767d0ea8827d26
+rabbit.py core/ReplaceBinaryOperator_Div_Sub 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 564a2354d3d24ddeae77cf6f48ee01fb
+rabbit.py core/ReplaceBinaryOperator_Div_Mul 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] ced74ee659a04c988fa2b88fbf40ae9d
+rabbit.py core/ReplaceBinaryOperator_Div_Mul 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] caea8a979d0e4d86a4646bc4296c4212
+rabbit.py core/ReplaceBinaryOperator_Div_Mul 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 11fa8e9ea2054c30997742886a5dc055
+rabbit.py core/ReplaceBinaryOperator_Div_FloorDiv 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 27655e18bae34f9f81273fc085994e17
+rabbit.py core/ReplaceBinaryOperator_Div_FloorDiv 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] c9767b8c85d14a3bb489c3621e999230
+rabbit.py core/ReplaceBinaryOperator_Div_FloorDiv 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 948450765f2f499f926156cd49868377
+rabbit.py core/ReplaceBinaryOperator_Div_Mod 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 6dd1a356b2ed41bf959b65fa29367f63
+rabbit.py core/ReplaceBinaryOperator_Div_Mod 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 20f0998d3e3044e7a0f7b401ca0bbe4b
+rabbit.py core/ReplaceBinaryOperator_Div_Mod 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 76a41566a2de453ca72534afda1c4cf0
+rabbit.py core/ReplaceBinaryOperator_Div_Pow 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 3bb4fe1322b14be4b973bb1fc91ef1bc
+rabbit.py core/ReplaceBinaryOperator_Div_Pow 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] cfb1a2d24e75416f8eed0cdca6f2d84e
+rabbit.py core/ReplaceBinaryOperator_Div_Pow 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 3f63bda022904a65846148ae3deb9a3e
+rabbit.py core/ReplaceBinaryOperator_Div_RShift 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 7ab01480af8847f1a88fca6e0016883e
+rabbit.py core/ReplaceBinaryOperator_Div_RShift 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 6e6877cd4e784feca67a5aaaf02f67d6
+rabbit.py core/ReplaceBinaryOperator_Div_RShift 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 39da69a2f10d46988ffe6978e82bd487
+rabbit.py core/ReplaceBinaryOperator_Div_LShift 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 1f5b7786017c483fb652ee8bfeb58d2c
+rabbit.py core/ReplaceBinaryOperator_Div_LShift 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 1467adbf2891461596e886b992669277
+rabbit.py core/ReplaceBinaryOperator_Div_LShift 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] f27b292fa81b4c0e96a854c53217ed70
+rabbit.py core/ReplaceBinaryOperator_Div_BitOr 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] ea924e7570b3462a8548c2f57a078224
+rabbit.py core/ReplaceBinaryOperator_Div_BitOr 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 1378d840fc0942298e4b08f567da3a93
+rabbit.py core/ReplaceBinaryOperator_Div_BitOr 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 1a4a7fb166a648ed8831b22b2e62841f
+rabbit.py core/ReplaceBinaryOperator_Div_BitAnd 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 80d4ca90aad047f4b76105df4447cc0b
+rabbit.py core/ReplaceBinaryOperator_Div_BitAnd 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] e763b642015c4d9d989a0813a47ac575
+rabbit.py core/ReplaceBinaryOperator_Div_BitAnd 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 6065459ba89d4649b7fe304ef746f28f
+rabbit.py core/ReplaceBinaryOperator_Div_BitXor 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] c1c56dfb9f70437ea4908bdd882f0687
+rabbit.py core/ReplaceBinaryOperator_Div_BitXor 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 9777682d530e456c9be60e8d77722407
+rabbit.py core/ReplaceBinaryOperator_Div_BitXor 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 1b2450069ee64e5b8e73aaa420478a8d
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_Add 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 601336771bb1427980ae7d0904b7a622
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_Add 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 7e73fd7db7b04c93a5cf4ac129da130d
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_Add 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] c730cc946b06408190023b7241c4f569
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_Sub 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 0c4c3931e95f4ceca1629f2f7f4eefd1
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_Sub 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 19f4b27f99e2485bbaefa9b3e8389531
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_Sub 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] ae9b6590cc6e4ffaa0736faa53c731e9
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_Mul 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 5dbf45abe53d40b4ab6e5936a6019905
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_Mul 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 5014ea4a10084659bf9a2313ace04c45
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_Mul 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 58b0dbf8dc32444f96a94e7dcd299f03
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_Div 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] e4d345ff437c4972ae6ab0f5fc6ff944
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_Div 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] d8f0e56b865b47f2ba59fbf7c1950038
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_Div 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 3574494da1cd4329bd7919ef572976c3
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_Mod 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 460c90fdc5a34c6b9afd90ca3fc281b1
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_Mod 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 21f0a61fcd364938ba45fa20bab8d590
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_Mod 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 866ff7dad49f47a49d34ab94e9242552
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_Pow 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] fa9a3cfd4d4b436380008f6b8e0f799c
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_Pow 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 1c86bf80b6124462becb1b49c95ab777
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_Pow 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 694976c0244c4fe6901fa4711532461d
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_RShift 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] adf643ccf0954b519852bb7b2e89b612
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_RShift 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] bb4e78aa9fb94aae8dc9b98e4f01e830
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_RShift 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 15c3aa6429ff415c93e34df828ac1ea0
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_LShift 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] ebd4f1f4b86b4291bc5b131b43204626
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_LShift 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 949fac63dcc24844a4a20f6930c75bee
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_LShift 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 1108b59981c642a595c00012601efa36
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_BitOr 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] db049ea5b9d8473ab9c6d6c9edc311a0
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_BitOr 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] daf74216cbaa4b389550e1eca2e1725d
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_BitOr 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 8051ce4a34614d16944cfe8c5ef40e31
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_BitAnd 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] b53b146cc50c4c65a202064ab7930e43
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_BitAnd 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 54edd37a0cc244e7b4a46265f65a7947
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_BitAnd 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 06318aff979e4cfd8a7647da386c3be2
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_BitXor 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 05f4d4c107ab4f6684cebca5fc301b34
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_BitXor 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 74d5bbeb52c3441d880549a1c6df3b85
+rabbit.py core/ReplaceBinaryOperator_FloorDiv_BitXor 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 71c56c5372fe4fdca785213d97951919
+rabbit.py core/ReplaceBinaryOperator_Pow_Add 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 665b1f939717451eaad599007aed9936
+rabbit.py core/ReplaceBinaryOperator_Pow_Add 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 1e9a7fecab904330bca6922d3bb5e58f
+rabbit.py core/ReplaceBinaryOperator_Pow_Add 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 2f5040509d8e4dd6bd9d97772a5d8f2d
+rabbit.py core/ReplaceBinaryOperator_Pow_Add 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 3aee9154a84a4d6d8ade824f1ef96d57
+rabbit.py core/ReplaceBinaryOperator_Pow_Add 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 3bf8e692d1154f6ab4d5e95c46de9148
+rabbit.py core/ReplaceBinaryOperator_Pow_Sub 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] d71bbd3cf9db4e2dadd6bdc4560281c0
+rabbit.py core/ReplaceBinaryOperator_Pow_Sub 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 7b0c4aa17dfe427886a6984398fbb244
+rabbit.py core/ReplaceBinaryOperator_Pow_Sub 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 93f42560c4134a999a552c3364d9d9e5
+rabbit.py core/ReplaceBinaryOperator_Pow_Sub 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 7ba9a4f8456c4a3981b42f42b50ecb7d
+rabbit.py core/ReplaceBinaryOperator_Pow_Sub 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 46cf0fbbeef14316970a601170faf37e
+rabbit.py core/ReplaceBinaryOperator_Pow_Mul 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 7b05a20be7f9448180945f04152e938e
+rabbit.py core/ReplaceBinaryOperator_Pow_Mul 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] dc0ac216bf5743c19fb8598c5b858c2e
+rabbit.py core/ReplaceBinaryOperator_Pow_Mul 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 07390f8b8a0242bfb4c26ae847cabfdf
+rabbit.py core/ReplaceBinaryOperator_Pow_Mul 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 510546b1e05d4c95b8d58a4eaf1680b0
+rabbit.py core/ReplaceBinaryOperator_Pow_Mul 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 4d24e4aad932430bbe9fa03dca42e895
+rabbit.py core/ReplaceBinaryOperator_Pow_Div 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] d7165cd131b941dea229bed95c89176d
+rabbit.py core/ReplaceBinaryOperator_Pow_Div 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] cb59e56fc627453ba4cbfa126f0dec97
+rabbit.py core/ReplaceBinaryOperator_Pow_Div 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 4cbb0884e2494b21aa9c10de26b1ff37
+rabbit.py core/ReplaceBinaryOperator_Pow_Div 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 8a9979c21adc4ac4b34416618f8091d6
+rabbit.py core/ReplaceBinaryOperator_Pow_Div 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] b9d00b34f7ed46e0ac6e27f31dd5d782
+rabbit.py core/ReplaceBinaryOperator_Pow_FloorDiv 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] f0e5f0967ad4421aa1c63d1538f045a5
+rabbit.py core/ReplaceBinaryOperator_Pow_FloorDiv 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 781b599caec448318024327ed8d98518
+rabbit.py core/ReplaceBinaryOperator_Pow_FloorDiv 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] d8c2d62e9b2143ba9852e6702105eb97
+rabbit.py core/ReplaceBinaryOperator_Pow_FloorDiv 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 218de26f59c248c8b79caf2e32f8596b
+rabbit.py core/ReplaceBinaryOperator_Pow_FloorDiv 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 147f83b8be294085987ffa418b016dc4
+rabbit.py core/ReplaceBinaryOperator_Pow_Mod 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 416b55ffff294edb8fdebc4525e0c210
+rabbit.py core/ReplaceBinaryOperator_Pow_Mod 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] a7e5e82276334bc6bb1acadaf4b042c5
+rabbit.py core/ReplaceBinaryOperator_Pow_Mod 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 5d4887762a084c1cab8623e5ebff5fc5
+rabbit.py core/ReplaceBinaryOperator_Pow_Mod 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 73fb1a00c2df4beda0b8d578d3b83de3
+rabbit.py core/ReplaceBinaryOperator_Pow_Mod 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] d7802aa776b243b3b112e853bc9a201c
+rabbit.py core/ReplaceBinaryOperator_Pow_RShift 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 6728abb9081245d8872018dcd9c3c5ab
+rabbit.py core/ReplaceBinaryOperator_Pow_RShift 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 6e84f97757a84b81ad6d8b7fff0947f9
+rabbit.py core/ReplaceBinaryOperator_Pow_RShift 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 62165373c6c948c5970fa2eb5b502d26
+rabbit.py core/ReplaceBinaryOperator_Pow_RShift 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 4a33f9679084489d8d9b7fad954ff1cc
+rabbit.py core/ReplaceBinaryOperator_Pow_RShift 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 47ec0f8f4c6348578eca9f1fd698254c
+rabbit.py core/ReplaceBinaryOperator_Pow_LShift 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 31354ce5da4f47e8b81583cef310d8e2
+rabbit.py core/ReplaceBinaryOperator_Pow_LShift 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] abcc9a8137e746e490b28d223f1a1ec1
+rabbit.py core/ReplaceBinaryOperator_Pow_LShift 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] b4d9b57ada994243bde69fc012ade9a0
+rabbit.py core/ReplaceBinaryOperator_Pow_LShift 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 8e37ffa195f74a32ab7861f91768934e
+rabbit.py core/ReplaceBinaryOperator_Pow_LShift 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 48e0538934d243c1b12179e2bbaf3370
+rabbit.py core/ReplaceBinaryOperator_Pow_BitOr 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 0c0fc7181a2a407eb2b88b1fa2eaaa5c
+rabbit.py core/ReplaceBinaryOperator_Pow_BitOr 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] d5d8e32ef4cf493888fdba68b2a4c4ee
+rabbit.py core/ReplaceBinaryOperator_Pow_BitOr 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] de41cd93338548e3af3812fcd49e7169
+rabbit.py core/ReplaceBinaryOperator_Pow_BitOr 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] d2423c979f1243b7a562c0060cff3799
+rabbit.py core/ReplaceBinaryOperator_Pow_BitOr 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 3bfced19ed8d4664b789f3f56202104c
+rabbit.py core/ReplaceBinaryOperator_Pow_BitAnd 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] e565e70a2ddc40d9bd3b4fa95ce9fc35
+rabbit.py core/ReplaceBinaryOperator_Pow_BitAnd 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] a2ef23f01e234bb687a61cbd4bfe0010
+rabbit.py core/ReplaceBinaryOperator_Pow_BitAnd 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 571623b7e88946289140a336924bd1dd
+rabbit.py core/ReplaceBinaryOperator_Pow_BitAnd 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] d49392f715634584bc5ddecc6b042860
+rabbit.py core/ReplaceBinaryOperator_Pow_BitAnd 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] b539c6dfeabc437f94f5e523c7a950ba
+rabbit.py core/ReplaceBinaryOperator_Pow_BitXor 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] f6f456dcb6c647029077870d05d2da58
+rabbit.py core/ReplaceBinaryOperator_Pow_BitXor 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 893160164f2c4c5182923af8c765e4b8
+rabbit.py core/ReplaceBinaryOperator_Pow_BitXor 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 8e70fec040534f6c9b5d6f25e328f80d
+rabbit.py core/ReplaceBinaryOperator_Pow_BitXor 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] a3894dadd0a2438a89ee36efc2347674
+rabbit.py core/ReplaceBinaryOperator_Pow_BitXor 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] f054461086c549898a832f271d900f1d
+rabbit.py core/ReplaceComparisonOperator_Gt_Eq 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] ae790c82dece4e8d9a6cbab47aa80ea6
+rabbit.py core/ReplaceComparisonOperator_Gt_NotEq 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
+[job-id] bb870d16847845b191320b4d418dc8d5
+rabbit.py core/ReplaceComparisonOperator_Gt_Lt 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] ba2481d24ee24357bde986bf783e6d22
+rabbit.py core/ReplaceComparisonOperator_Gt_LtE 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] b20fe95d89ba4d38a911073d9a887326
+rabbit.py core/ReplaceComparisonOperator_Gt_GtE 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 41fda4b560ed4bf8b63ba72ee3255214
+rabbit.py core/ReplaceUnaryOperator_USub_UAdd 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 37649d8237a8477eb4605de2ae2b30b3
+rabbit.py core/ReplaceUnaryOperator_USub_UAdd 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 2e425c4214274e8e83b723f0d51579a1
+rabbit.py core/ReplaceUnaryOperator_USub_UAdd 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] b613c427834d41b19b410ef7b0ef275f
+rabbit.py core/ReplaceUnaryOperator_USub_Invert 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 09835b54690d49e195f877f08721b509
+rabbit.py core/ReplaceUnaryOperator_USub_Invert 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] a68b1a373d38466bb6fa018ea36fcd5d
+rabbit.py core/ReplaceUnaryOperator_USub_Invert 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] a1261b8cfe4b47ec8e75181f04660bc5
+rabbit.py core/ReplaceUnaryOperator_USub_Not 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 3d071ed2c6f14bdc8ab68e02f0629483
+rabbit.py core/ReplaceUnaryOperator_USub_Not 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 3776edc5af4a4ea2961ef1b75b284c6f
+rabbit.py core/ReplaceUnaryOperator_USub_Not 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] f70579d7289c422e81ef189c3ad5d01e
+rabbit.py core/ReplaceUnaryOperator_Delete_USub 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 02a464039b474e9f82640616c487cf79
+rabbit.py core/ReplaceUnaryOperator_Delete_USub 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] a1cba9a2cfb54dcfb20f95ef33d6faf0
+rabbit.py core/ReplaceUnaryOperator_Delete_USub 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] a7483ecb00c24345abae25f7d97e2aa1
+rabbit.py core/AddNot 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 1f2af04b45504a85b051a86f037b81df
+rabbit.py core/NumberReplacer 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 82b572f8ba4441cdbb4ed1eb9dab0098
+rabbit.py core/NumberReplacer 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] e7b50fcf7f0740dc91c34e272c1d6e2e
+rabbit.py core/NumberReplacer 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] d869219aee244b399b7e62781e49fa58
+rabbit.py core/NumberReplacer 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 45140ab6a72b443394e760b8e04bf6d9
+rabbit.py core/NumberReplacer 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 794b924d44bd4e3ab8050ebba6ff056e
+rabbit.py core/NumberReplacer 5
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 8e5f8c81bdc3430fa5fef22aa0941577
+rabbit.py core/NumberReplacer 6
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 08433f87a7c7448a92d9ec6a1cdf7e70
+rabbit.py core/NumberReplacer 7
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 041fea9458ff455e8134450dc8a42f2a
+rabbit.py core/NumberReplacer 8
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] a7217b89d2ff4a5aa35c0dd3b0d30d5e
+rabbit.py core/NumberReplacer 9
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 53f4631c238a4a0b91e0557f8d3110b2
+rabbit.py core/NumberReplacer 10
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] c4db590c1318482fa3cc4106a6912d9b
+rabbit.py core/NumberReplacer 11
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 87715be22e304e9983a5f6f4331f83d5
+rabbit.py core/NumberReplacer 12
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 9a982af3e7c64eaf95ec6a12f945bf5c
+rabbit.py core/NumberReplacer 13
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 37e9b2fe87b843f3820e04fb652c0c86
+rabbit.py core/NumberReplacer 14
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 60f7f91c01534e228bedaf932399de60
+rabbit.py core/NumberReplacer 15
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 4354b0f33163461fa113fd946f9fed78
+rabbit.py core/NumberReplacer 16
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 9079651d4a85401cab487cd8d1bbffce
+rabbit.py core/NumberReplacer 17
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 4db39b706ed64472aeba891a8a34d822
+rabbit.py core/NumberReplacer 18
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] b1f928eaaee147c8a8b05392737d8467
+rabbit.py core/NumberReplacer 19
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] c9e9841d01284125b5e01507c012dcee
+rabbit.py core/NumberReplacer 20
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] d38657b7aa7d4eca96ca189c2a4f7fbe
+rabbit.py core/NumberReplacer 21
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] d32e838237ea42a0b516f9c46252483d
+rabbit.py core/NumberReplacer 22
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 51f9476c90ab44b8be4da209ff40c53b
+rabbit.py core/NumberReplacer 23
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 3c43f93a644d486b9e71f546caac4a9a
+rabbit.py core/NumberReplacer 24
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] c47cd932ea8f4293acba7961ede7af70
+rabbit.py core/NumberReplacer 25
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] eb487f60c5af47e193dd96a1a70c0d3f
+rabbit.py core/NumberReplacer 26
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] ee817eed096c4b0b976554e65730227e
+rabbit.py core/NumberReplacer 27
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 6e24a14fc9fc42f0939b334556c007d0
+rabbit.py core/NumberReplacer 28
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 6499b0dbf6064f94b5bbc5cda898341a
+rabbit.py core/NumberReplacer 29
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 49ad147526bc4f5e8711abb390072118
+rabbit.py core/NumberReplacer 30
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] fdfc77bb62a647cd89c56fd8463fc8c5
+rabbit.py core/NumberReplacer 31
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 713fd682dd91416facc1b2c0dbd9c47e
+rabbit.py core/NumberReplacer 32
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 1cbf3ca7e408422dbea20269cbe87ae7
+rabbit.py core/NumberReplacer 33
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 39554113a622484789945fa744ccf9c1
+rabbit.py core/NumberReplacer 34
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 3db5746a4187479da1bbcc157e4055fe
+rabbit.py core/NumberReplacer 35
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 8f06ade55ea040e48816a312dc86cd4b
+rabbit.py core/NumberReplacer 36
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] ad8ca489a8494e9fb0b51e366a8ca92d
+rabbit.py core/NumberReplacer 37
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 6bfe06a7032841c9bfaf87e4038d8b0c
+rabbit.py core/NumberReplacer 38
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 0d1a88ef98b24ccca53a92b5eafc9233
+rabbit.py core/NumberReplacer 39
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 04dae8321c184b4c968d454fd401eccd
+rabbit.py core/NumberReplacer 40
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] a2b1f7bf000645bf83b99a23387a3746
+rabbit.py core/NumberReplacer 41
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] a54f3be8c0da43b3a77c354510cfd49d
+rabbit.py core/NumberReplacer 42
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 4f43c942e83647928aba214e91b4a95a
+rabbit.py core/NumberReplacer 43
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] d45694d9c7584f879fdb4a00bc3ee060
+rabbit.py core/NumberReplacer 44
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] c968f0c2c67b43abbeaba07634b2b941
+rabbit.py core/NumberReplacer 45
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 775c9378c5ba44f3adb0dc7f93da48aa
+rabbit.py core/NumberReplacer 46
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 93253ca583db440faf05f427706f0403
+rabbit.py core/NumberReplacer 47
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 28ef71ddd5064aaa86d08475dadcf438
+rabbit.py core/NumberReplacer 48
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 8db4ad93b06448c199f8ff23fe8ad318
+rabbit.py core/NumberReplacer 49
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] c332340cc7ea451087c89e9d92842f27
+rabbit.py core/NumberReplacer 50
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 31b70db172ce48e5a2672a86ea6e3a05
+rabbit.py core/NumberReplacer 51
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] f0eac44702eb4dc5ac296800e2163acc
+rabbit.py core/NumberReplacer 52
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
+[job-id] 51fd48b1f7394017b75688d452569a30
+rabbit.py core/NumberReplacer 53
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 1386a2a43aaa4f52b2b438d1b5b2e88f
+rabbit.py core/NumberReplacer 54
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 7692a263765b42bb882fb2eedb9a7b20
+rabbit.py core/NumberReplacer 55
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] a95e900722be4ac3ba82c653eea2b97c
+rabbit.py core/NumberReplacer 56
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 246611802b8840b58db8a8b4190352a0
+rabbit.py core/NumberReplacer 57
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 2a2fbf20d10f483fbe319d7b54993a8c
+rabbit.py core/NumberReplacer 58
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] baabcce89c264b26980ad806218e4e1e
+rabbit.py core/NumberReplacer 59
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 148f603ee5384ea7adcc0a628662070a
+rabbit.py core/NumberReplacer 60
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] f9a3aa1a565d4247b2eaf501ff1d3533
+rabbit.py core/NumberReplacer 61
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 4797866444b442ceb189473887d6bdbb
+rabbit.py core/NumberReplacer 62
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 88789b6c34eb47fabac426f34e641797
+rabbit.py core/NumberReplacer 63
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 5befff004be54126adc89dcb7f0147cf
+rabbit.py core/NumberReplacer 64
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 1e4e3e88a1da4cf7b50a3835a02707b8
+rabbit.py core/NumberReplacer 65
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 1f80401f530648cb9fed52eb44caacb0
+rabbit.py core/NumberReplacer 66
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] e17b710655a44f5f878563d9ec607f70
+rabbit.py core/NumberReplacer 67
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] ace1ee54d3474e02b7984b4fdd6e1f74
+rabbit.py core/NumberReplacer 68
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 5c3c397aec5c4031b81f8f41838db566
+rabbit.py core/NumberReplacer 69
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 6e823892b1d5461295844d9b5e33ecd3
+rabbit.py core/NumberReplacer 70
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 2f815b7334134f15a69361ace353df04
+rabbit.py core/NumberReplacer 71
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] aed12863e5f345fca2d2d48de693e104
+rabbit.py core/NumberReplacer 72
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 8cb9c500037f419aa3c03f98ab7febef
+rabbit.py core/NumberReplacer 73
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] f639057cd37b4822a90e66ec11d24f01
+rabbit.py core/NumberReplacer 74
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] df68a229e18a4aaa9942434e12a7b8ff
+rabbit.py core/NumberReplacer 75
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] b70e5b90f06b44c0b25042a380315aa3
+rabbit.py core/NumberReplacer 76
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 9d651b873ce94890bdbaa4e3bcdb0270
+rabbit.py core/NumberReplacer 77
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 9aa2c216d6a84425858c472544ddba9f
+rabbit.py core/NumberReplacer 78
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 539c59c259a344e4a6e8fe9f7dd9055d
+rabbit.py core/NumberReplacer 79
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 5fa5a601d0694f1c85d0f5b55e2fa336
+rabbit.py core/NumberReplacer 80
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
+[job-id] ce446f566bce47bd89752615d04ab270
+rabbit.py core/NumberReplacer 81
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 4e361a689eff40d9bf45b0560688bf20
+rabbit.py core/NumberReplacer 82
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] dd626bfaba0743cd86f03dc0844b8724
+rabbit.py core/NumberReplacer 83
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 6e90ceba67144a7398497627df163c96
+rabbit.py core/NumberReplacer 84
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 190f5ac91eec40bd85451ad65c6533ae
+rabbit.py core/NumberReplacer 85
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 2fa855512c0a46afb6d00d3458be7976
+rabbit.py core/NumberReplacer 86
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] a8b897ab00c143e59599da24a2d51950
+rabbit.py core/NumberReplacer 87
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 1555b10d4c8e4b4c9a3676c332043720
+rabbit.py core/NumberReplacer 88
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] cc05a2025ee74c61aadc9b35059b586f
+rabbit.py core/NumberReplacer 89
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 26bc8e9950ea4029acab278889c8997f
+rabbit.py core/NumberReplacer 90
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] e32657aca93045969d35c9d07a668b72
+rabbit.py core/NumberReplacer 91
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 208b835a2f204af1ab82001b6f63ec8c
+rabbit.py core/NumberReplacer 92
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 375b6b052ff64f9190ab5afd74500b09
+rabbit.py core/NumberReplacer 93
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] f2781bbabd634fc586a788a42a52d808
+rabbit.py core/NumberReplacer 94
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] b6bff4598b2d4067b006b0d4aee93410
+rabbit.py core/NumberReplacer 95
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] ea788524c6734494a0fca503451e6f95
+rabbit.py core/NumberReplacer 96
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 198db8d151a947d792168f76455810cd
+rabbit.py core/NumberReplacer 97
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] bddaca0187dc400ba0958c7934f308e5
+rabbit.py core/NumberReplacer 98
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 6c641ad0ec42437ba171ed4057a0968f
+rabbit.py core/NumberReplacer 99
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 9eab1978b7db4b9baf7bfe222ef3f1b6
+rabbit.py core/NumberReplacer 100
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 996af01abe2a44e9a3112f8305584bae
+rabbit.py core/NumberReplacer 101
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 673100d0f917487ca44b7476788bb958
+rabbit.py core/NumberReplacer 102
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 0a62e13f9e264c528ed3c570a9d219c2
+rabbit.py core/NumberReplacer 103
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] e6974609815e4f85aa776df875e2bc17
+rabbit.py core/NumberReplacer 104
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] d34c4fc063f24667b9a23155bcc05483
+rabbit.py core/NumberReplacer 105
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] ba9e5059992b49e1b15fb26f1d14b60b
+rabbit.py core/NumberReplacer 106
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 7597e750a4b1443ba1278b539de50508
+rabbit.py core/NumberReplacer 107
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 8ab1a579b324447cb29727f019f6aea5
+rabbit.py core/NumberReplacer 108
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 9fd12850faea43b399a2b9bacef7effb
+rabbit.py core/NumberReplacer 109
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 8f8dc042bd5949609962b52602cface1
+rabbit.py core/NumberReplacer 110
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] b7e0273a682c45bd81d366907c27af77
+rabbit.py core/NumberReplacer 111
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 6503e0bd25f0438097c2d7be9a0be697
+rabbit.py core/NumberReplacer 112
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 75d782cf8a1842e09476296e6f948c69
+rabbit.py core/NumberReplacer 113
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] c836028dfb5249c3880a795231cd24e1
+rabbit.py core/NumberReplacer 114
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 583a819075ff416fae9574a2ce893de0
+rabbit.py core/NumberReplacer 115
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 9f61295b96b64f0e8753c30cb2717d3a
+rabbit.py core/NumberReplacer 116
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] c975beb24ccc4bef8683d650612107a5
+rabbit.py core/NumberReplacer 117
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 24fa27ab140f4c6585467c50ace6f89e
+rabbit.py core/NumberReplacer 118
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 55c42cf8bb3548e49110a2aa248f651e
+rabbit.py core/NumberReplacer 119
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] d66263a8652c4e05bc01589d8217189f
+rabbit.py core/NumberReplacer 120
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 34d7bb0b42a6442b936abebed19e18fe
+rabbit.py core/NumberReplacer 121
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 384449f4955a48e19ea405d56c4b508b
+rabbit.py core/NumberReplacer 122
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 462391fe070f45fbbc975cc309a31312
+rabbit.py core/NumberReplacer 123
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 0a123998632d4c23b2fd6deb0a19f304
+rabbit.py core/NumberReplacer 124
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] c096de9440d547c9902043f8ceb76e70
+rabbit.py core/NumberReplacer 125
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 4c29d42f82d54def97ab559a3cc9b7e8
+rabbit.py core/NumberReplacer 126
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] d96a2f4232134c1e81021508dad618ad
+rabbit.py core/NumberReplacer 127
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] b0feb7e609dd470da2bb0a9a12bea77c
+rabbit.py core/NumberReplacer 128
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] b20376239b2045eba759bf07b78d26c3
+rabbit.py core/NumberReplacer 129
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+total jobs: 544
+complete: 544 (100.00%)
+surviving mutants: 11 (2.02%)
