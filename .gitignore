@@ -10,3 +10,4 @@ __pycache__/
 
 tests/ui-snapshots/__diff__/
 mutation/reports/*.html
+.DS_Store
