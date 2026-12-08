@@ -1,0 +1,9 @@
+# rabbit.py: the obfuscated script. Killed by unit-tests/, which run it as a subprocess.
+[cosmic-ray]
+module-path = "rabbit.py"
+timeout = 60.0
+excluded-modules = []
+test-command = "python -m pytest -x -q -p no:cacheprovider unit-tests"
+
+[cosmic-ray.distributor]
+name = "local"

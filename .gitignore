@@ -9,3 +9,4 @@ __pycache__/
 .tox/
 
 tests/ui-snapshots/__diff__/
+mutation/reports/*.html

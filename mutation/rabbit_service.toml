@@ -1,0 +1,9 @@
+# rabbit_service.py: the internal compute service. Killed by unit-tests/ (in-process TestClient).
+[cosmic-ray]
+module-path = "rabbit_service.py"
+timeout = 60.0
+excluded-modules = []
+test-command = "python -m pytest -x -q -p no:cacheprovider unit-tests"
+
+[cosmic-ray.distributor]
+name = "local"
