@@ -7,3 +7,5 @@ __pycache__/
 .github/skills/
 
 .tox/
+
+tests/ui-snapshots/__diff__/

@@ -71,6 +71,19 @@ pytest tests/
 BASE_URL=https://api-production-d3790.up.railway.app pytest tests/
 ```
 
+**Visual tests (UI)**
+
+`tests/test_ui_visual.py` takes full-page screenshots of `/rabbit-ui` in four states (initial, result, client error, server error) at desktop and mobile widths. It compares each screenshot with a baseline in `tests/ui-snapshots/`. Browsers and operating systems render fonts and form controls differently, so each browser and platform has its own baselines.
+
+```bash
+playwright install chromium webkit                                  # once
+pytest tests/test_ui_visual.py                                      # Chromium
+pytest tests/test_ui_visual.py --browser chromium --browser webkit  # also the Safari engine
+UPDATE_SNAPSHOTS=1 pytest tests/test_ui_visual.py                   # accept an intended change
+```
+
+When a screenshot doesn't match, the test writes the actual image and a diff (changed pixels in magenta) to `tests/ui-snapshots/__diff__/`.
+
 **Unit tests across Python versions (tox)**
 
 `tox.ini` runs `unit-tests/` on Python 3.10–3.14 and skips any version that isn't installed. With `tox-uv`, any missing interpreters are downloaded for you:
