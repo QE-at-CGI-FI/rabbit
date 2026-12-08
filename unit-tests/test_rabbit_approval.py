@@ -40,7 +40,7 @@ def rabbit(n):
 
 
 # Known bug (strict xfail: will alert when fixed)
-@pytest.mark.xfail(strict=True, reason="BUG: float precision in Binet's formula; wrong from n=71")
+@pytest.mark.xfail(strict=True, reason="BUG: returns F(n+1), not F(n), from n=0; and float precision in Binet's formula, wrong from n=71")
 def test_rabbit_matches_fibonacci_reference():
     verify_all_combinations(
         rabbit,

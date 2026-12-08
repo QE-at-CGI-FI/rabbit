@@ -42,12 +42,12 @@ Authentication is checked **before** `n` is validated: `/rabbit/abc` without a k
 The UI at `/rabbit-ui` calls the same API, but it adds its own handling of both input and output:
 
 - **Input:** the UI reads the field with `parseInt`, so `1.9` becomes `1`. Empty or non-positive input is rejected in the browser before any request is sent. Values above `1473` are passed through, and the API's error message is shown.
-- **Output:** the browser parses the JSON number as a JavaScript `Number`, so large results don't look the same as in the API (see observation 3).
+- **Output:** the UI's script (`res.json()`) parses the JSON number as a JavaScript `Number`, so large results don't look the same as in the API (see observation 3).
 - The page also displays the source code of the calculation. That's a reference that gives away the answer to anyone who reads it.
 
 ### Input 5: the environment (local or deployed)
 
-The same code runs in both, as two containers. The deployed API accepts the same default key `aaa` that the code falls back to, so the "secret" is effectively not set.
+The same code runs in both, as two containers built from the same Dockerfiles. The deployed API accepts `aaa`, which is also the key the code falls back to when no secret is configured. So on Railway the secret is either not set or set to that same default. From the outside you can't tell which, but either way it isn't secret.
 
 ## Description of the functionality
 
@@ -65,12 +65,12 @@ How the hypothesis was tested: the first values suggested Fibonacci. The hypothe
 
 1. **Wrong results from n = 71.** `rabbit(71)` returns `498454011879265`, but the correct value is `498454011879264`. From there on every result is an approximation. For example, `rabbit(77)` returns `8944394323791488` instead of `8944394323791464`. The values look plausible, so the error is easy to miss unless you check them independently.
 2. **Off by one, or not?** The rabbit problem gives 1, 1, 2, 3, 5, … pairs for months 1, 2, 3, …. The API returns 1, 2, 3, 5, …, so either the sequence starts one step late or `n` means something other than "month". With no spec this is a question, not a bug.
-3. **The UI shows different numbers than the API.** From `n = 78` the result is larger than JavaScript can represent exactly, so the UI shows rounded digits: for `n = 100` the API says `573147844013819035648` and the UI says `573147844013819040000`. From `n = 102` the UI switches to exponent notation, such as `1.5005205362069012e+21`. At `n = 1473` the API returns 308 digits and the UI shows `4.992254605478015e+307`.
+3. **The UI shows different numbers than the API.** The UI's script reads the result as a JavaScript number, which can't represent integers above 2^53 exactly. The correct values pass that limit at F(79), from `n = 78`, but the API's own (already inexact) values for `n = 78` and `79` happen to survive the conversion, so the UI first shows different digits from the API at `n = 80`: for `n = 100` the API says `573147844013819035648` and the UI says `573147844013819040000`. From `n = 102` the UI switches to exponent notation, such as `1.5005205362069012e+21`. At `n = 1473` the API returns 308 digits and the UI shows `4.992254605478015e+307`.
 4. **Two error formats.** Range errors return `detail` as a string, while type errors return `detail` as a list of objects. A client has to handle both.
 5. **Lenient parsing.** `007`, `+5`, a leading space, `5.0` and `1_000` are all accepted. `5.0` is accepted but `1.5` is not. None of this is wrong, but nothing says it's intended either.
 6. **The key isn't secret.** The same key `aaa` is written in the UI's JavaScript, so anyone can read it from the page source. Authentication keeps out nobody who has opened the UI.
 7. **The upper limit 1473 looks arbitrary.** Nothing in the response explains it. It turns out to be where the calculation overflows (Part 2), which is a technical limit, not a business rule.
-8. **The UI's number field differs by browser.** Chrome shows up and down arrows that Safari doesn't. This is cosmetic, but it changes how a user might enter values.
+8. **The UI's number field differs by browser.** Chromium shows the up and down arrows only when the pointer is over the field. WebKit (Safari's engine) and Firefox show them all the time, each in its own style. This is cosmetic, but it changes how a user might enter values. Checked in Playwright's Chromium, WebKit and Firefox, not in Safari itself.
 
 ## Automated checks worth keeping
 
@@ -79,4 +79,4 @@ How the hypothesis was tested: the first values suggested Fibonacci. The hypothe
 - The boundaries: `0`, `1`, `1473`, `1474`.
 - Missing key and wrong key give `401`.
 
-The repo's existing tests only check `n` from 1 to 10, so they can't detect observations 1 and 3.
+The repo's original API tests (`tests/`) check result values only for `n` from 1 to 10, and `n = 1473` only for its status code, so they can't detect observations 1 and 3. The unit tests added later (`unit-tests/`) do catch observation 1, as known-bug (xfail) tests.

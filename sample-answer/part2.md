@@ -22,11 +22,11 @@ The six layers, from the inside out:
 | 1 | Logic | `rabbit.py`: obfuscated code that computes F(n+1) with Binet's formula, using floating-point numbers |
 | 2 | API | `main.py` and `rabbit_service.py`: FastAPI endpoints, authentication, validation |
 | 3 | UI | The `rabbit-ui` page: HTML and JavaScript served by the API |
-| 4 | Browser | Where the UI runs: Chrome, Safari and so on, with their own number handling and rendering |
+| 4 | Browser | Where the UI runs: Chrome, Safari and so on. Number handling is the same in all of them; form controls and rendering differ. |
 | 5 | Container | Two `python:3.12-slim` images, which pin the Python version the logic runs on |
 | 6 | Hosting | Railway: public HTTPS endpoint, private network between the containers, environment variables |
 
-Several of these were hard to see from the outside. From the black box you find the API, the UI and the browser. You infer that some logic exists. The second container, the private network and the pinned Python version only become visible in the repository.
+Several of these were hard to see from the outside. From the black box you find the API, the UI and the browser. The logic is visible too, because the UI displays `rabbit.py`, but from outside you can't tell where it runs. The second container, the private network and the pinned Python version only become visible in the repository.
 
 ## How Part 1 inputs map to layers
 
@@ -36,17 +36,17 @@ Several of these were hard to see from the outside. From the black box you find 
 | API key | API | Compared with `API_SECRET`, which defaults to `aaa` |
 | Method and path | API (FastAPI routing) | |
 | Channel | UI and browser | The UI adds `parseInt` on the way in and JavaScript number parsing on the way out |
-| Environment | Container and hosting | Same images locally and on Railway |
+| Environment | Container and hosting | Built from the same Dockerfiles locally and on Railway. Railway runs whatever was last uploaded with `railway up`, which may not match git. |
 | Python version | Container | **An input you can't vary from the outside.** See the Container risks. |
 
 ## Risks per layer
 
 ### 1. Logic: high focus
 
-- **Wrong results from `n = 71`.** Binet's formula with floats is exact only up to about 2^53. From `n = 71` the returned integers are approximations that look correct. This is the most important bug: nothing errors, it's just wrong.
+- **Wrong results from `n = 71`.** Binet's formula with floats is exact only while its rounding error stays below 0.5. A float carries about 16 significant digits, and the error inside `φ^(n+1)` and `1/√5` grows with the result, so it crosses 0.5 at `n = 71`. That result is about 5×10^14, well **below** 2^53 (about 9×10^15), so "floats are exact up to 2^53" doesn't apply here. From `n = 71` the returned integers are approximations that look correct. This is the most important bug: nothing errors, it's just wrong.
 - **Overflow at 1474.** The float calculation overflows (`OverflowError: Result too large`). The API's limit of 1473 exists to hide this, so the limit is a symptom, not a requirement.
-- **Off by one.** It returns F(n+1), so the sequence starts 1, 2, 3, 5 instead of the rabbit problem's 1, 1, 2, 3, 5. Called directly, `rabbit.py 0` returns 1, and so does `rabbit.py 1`. The README's challenge is to fix this while keeping the code's shape.
-- **Depends on Python internals.** The code finds built-in functions (`print`, `int`, `map` and others) by their *position* in Python's internal dictionaries. That order is not a stable guarantee. On Python 3.14 the script crashes with `AttributeError: 'str' object has no attribute '__dict__'`. This also explains the README's question about running natively on Windows: a different local Python version is enough to break it, and the containers hide this by pinning 3.12.
+- **Off by one.** It returns F(n+1), so the sequence starts 1, 2, 3, 5 instead of the rabbit problem's 1, 1, 2, 3, 5. Called directly, `rabbit.py 0` returns 1, and so does `rabbit.py 1`. The README asks whether it can be fixed while keeping the code's shape.
+- **Depends on Python internals.** The code finds what it needs by *position*. First it takes the 7th name in its own module globals (`vars()`) and expects it to be `__builtins__`. Then it picks built-in functions (`getattr`, `map`, `len`, `int`, `print`, `__import__`, `chr`, `sum`, `zip`) by their index in the builtins dictionary. Neither order is guaranteed. On Python 3.14 the script crashes with `AttributeError: 'str' object has no attribute '__dict__'`: 3.14 no longer puts `__annotations__` in module globals, so the 7th name becomes `__file__`, a string. Verified on 3.12 and 3.13 (work) and 3.14 (crashes). This is a likely explanation for the README's remark that it fails natively on Windows, where a recent Python install would be 3.14, but that wasn't tested on Windows. The containers hide the problem by pinning 3.12.
 
 ### 2. API: medium focus
 
@@ -56,17 +56,19 @@ Several of these were hard to see from the outside. From the black box you find 
 - One shared key, and authentication happens before validation, so unauthenticated users learn nothing about valid input.
 - Results up to 308 digits are sent as JSON *numbers*. Many JSON clients parse numbers as 64-bit floats, so a correct value can still be damaged on the client side.
 
-### 3. UI: medium focus
+### 3. UI: high focus
 
+- The page reads results with `res.json()`, which turns them into JavaScript numbers. Integers above 2^53 lose precision, so from `n = 80` the UI shows different digits from the API, and from `n = 102` it shows exponent notation such as `1.5005205362069012e+21`. Even if the logic were fixed, **the UI would still show wrong numbers**. The mistake is in the page's own code, so API tests alone can't find it, but a browser isn't needed either: running the page's script logic against API responses is enough.
 - The API key is written into the page's JavaScript, so it's public.
 - `parseInt` silently truncates: `1.9` becomes `1`.
 - The page shows the source code, which gives away the answer to a curious user.
-- Layout and fonts at different screen sizes and zoom levels.
+- Layout and fonts at different screen sizes and zoom levels. At phone widths the `rabbit.py` panel is clipped and has to be scrolled sideways.
 
-### 4. Browser: high focus
+### 4. Browser: low focus
 
-- JavaScript numbers can't represent large integers exactly. From `n = 78` the UI shows rounded digits, and from `n = 102` it shows exponent notation such as `1.5005205362069012e+21`. Even if the logic were fixed, **the UI would still show wrong numbers**. This risk lives in the browser layer, so API tests alone can't find it.
-- The number field renders differently in Chrome and Safari.
+- Every browser runs the UI's number handling the same way, so the display bug above isn't browser-specific. Testing more browsers doesn't find more of it.
+- What the browser *does* own is rendering and form controls. The number field's arrows differ between engines, and layout problems such as the clipped code panel only exist once something lays the page out. These can't be found by reading the HTML or running its script; they need a browser to show up.
+- Keyboard behaviour differs too. With its default settings, WebKit's Tab key stops only at the input and skips the button and the code block, as Safari does unless "Press Tab to highlight each item" is turned on. Whether the code block itself fails in Safari (accessibility finding F5) is still open.
 
 ### 5. Container: medium focus
 
@@ -82,12 +84,92 @@ Several of these were hard to see from the outside. From the black box you find 
 
 These are real, but they're configuration checks that rarely change. A smoke test after deployment covers most of them.
 
+## Known bugs by layer
+
+Every known bug, placed in the **lowest layer where it can be found**: the innermost layer where a test can still see it. Finding a bug lower down is cheaper and faster, and it points straight at the cause. Testing only higher up means each bug is mixed in with everything above it.
+
+Sources:
+
+- **P1-x:** Part 1 observations ([part1.md](part1.md)).
+- **B-x:** the black-box bug report ([scratchbook/bugs.md](../scratchbook/bugs.md)).
+- **A11y F-x:** the accessibility audit ([a11y-audits/rabbit-ui/audit-summary.md](../a11y-audits/rabbit-ui/audit-summary.md)).
+- **xfail:** a known-bug test in `unit-tests/`. The API tests in `tests/` have no xfails.
+- **Visual:** the screenshot tests in `tests/test_ui_visual.py` (Chromium and WebKit, 1280 px and 375 px), plus follow-up checks in Chromium, WebKit and Firefox at 320, 375, 768 and 1280 px.
+
+Several sources often describe the same bug, so each row merges them.
+
+### 1. Logic (`rabbit.py`)
+
+| Bug | Sources | Found at this layer by | Notes |
+| --- | --- | --- | --- |
+| Wrong results from n = 71 (float precision) | P1-1, B1 | xfail `test_matches_exact_oracle_above_70[71, 72, 100]` | Every layer above passes the wrong value on unchanged, with status 200 |
+| The 308-digit result at n = 1473 is a float artefact (12 of 308 digits correct) | B1 | xfail `test_1473_is_exact` | The worst point of the same bug |
+| Results break the recurrence r(n) = r(n−1) + r(n−2) | B3 | Not yet. Found by the black-box sweep (API layer). | Same cause as above. Needs no reference value, so it holds up whichever offset is intended. |
+| Off by one: returns F(n+1), so 1, 2, 3, 5, … | P1-2, B2 | xfail `test_rabbit_matches_fibonacci_reference` (approval against F(n) for n = 0 to 100) | The approval test fails for **two** reasons: the offset, from n = 0, and the precision, from n = 71. Its xfail reason names only precision. Whether the offset is a bug is still an open question. |
+| Crashes on Python 3.14+ (builtins looked up by position) | Part 2 (Logic) | Conditional xfail `test_runs_on_this_python_version` (xfails only on Python ≥ 3.14) | Can be found at the logic layer by running the script on another Python. The container layer **hides** it by pinning 3.12; it doesn't cause it. |
+| Overflow at n = 1474 | Part 2 (Logic), P1-7 | `test_1474_overflows` (passing, documents the behaviour) | The API's limit of 1473 masks it, so above the logic layer it looks like an arbitrary business rule |
+| `rabbit.py 0` → 1, `-1` → 0, no argument → 1, extra arguments ignored | Part 2 (Logic) | `test_zero_prints_1`, `test_negative_prints_0`, `test_no_argument_prints_1`, `test_extra_arguments_are_ignored` (passing, document current behaviour) | Masked by the API validation (`n ≥ 1`). Visible only at the logic layer. |
+
+### 2. API (`main.py`, `rabbit_service.py`)
+
+| Bug | Sources | Found at this layer by | Notes |
+| --- | --- | --- | --- |
+| Two error formats; range errors don't match the published schema; 401, 404 and 405 are undocumented | P1-4, B8 | Not yet. An in-process `TestClient` test would find it. | Schemathesis's response-schema check should also flag it (not run for this answer) |
+| Lenient parsing: `1_000` → 1000, `10_0` → 100, `1.0` → 1, `007`, `+5`, whitespace | P1-5, B7 | Not yet | FastAPI/pydantic integer parsing. `input` in the response echoes the reinterpreted value. |
+| With duplicate `X-API-Key` headers, the first one wins | B9 | Not yet | Starlette returns the first header. Reproduced against a local server (`aaa, bbb` passes the key check, `bbb, aaa` gets 401), so it doesn't need the hosting layer. |
+| Limits `1` and `1473` duplicated in three places | Part 2 (API) | `test_boundaries_accepted`, `test_out_of_range_rejected_without_running_script` (compute service) and the API boundary tests in `tests/` | A risk rather than a current bug. Nothing checks the UI's copy (`max="1473"`). |
+| Results up to 308 digits sent as JSON numbers | Part 2 (API) | `test_large_integer_result_is_preserved` (passing) | Correct at this layer. It becomes a bug only in clients that parse JSON numbers as floats (see UI below). |
+
+### 3. UI (`rabbit-ui` page)
+
+| Bug | Sources | Found at this layer by | Notes |
+| --- | --- | --- | --- |
+| The UI shows different numbers than the API: rounded from n = 80, exponent notation from n = 102 | P1-3, B4 | Not yet. Found by running the page's own JavaScript in Node.js, **without a browser**, then confirmed in Chromium, WebKit and Firefox, which all show identical digits. | The mistake is in the page's code (`res.json()` then `textContent = data.result`); the browser's JavaScript engine only carries it out, the same way in every browser. Measured against the API's own output, the first difference is at **n = 80**, not 78: the API's float values for n = 78 and 79 happen to survive the round trip. Measured against the *correct* values, the UI can't be exact from F(79) > 2⁵³. |
+| API key written into the page's JavaScript | P1-6, B5 | Not yet (static check of the HTML) | Can be found without running the page |
+| The page shows the source code (`rabbit.py`) | Part 2 (UI) | Not yet | By design for the exercise, but it gives the answer away |
+| `parseInt` truncates silently: `1.9` → 1, `1e3` → 1 | Part 2 (UI), B10 | Not yet | |
+| The page doesn't enforce its own `max="1473"`; larger values reach the API | B10 | Not yet | |
+| At phone widths (320 and 375 px) the `rabbit.py` panel is clipped and scrolls sideways | Visual | Visual tests at 375 px (mobile screenshots) | The cause is in the page's CSS: a `<pre>` with `overflow-x: auto` and lines wider than the screen. It looks the same in Chromium, WebKit and Firefox, so it belongs to the UI layer, but **it needs a browser to show up**: nothing in the HTML or the script reveals it until the page is laid out. The page itself doesn't scroll sideways. Fits at 768 px and wider. |
+| Accessibility: result and errors not announced (F2), focus lost after pressing the button (F1), contrast (F3, F4), orphan "Output" label (F6), weak focus indicator (F7), range not stated up front (F8), field not marked invalid (F9), no `<main>` landmark (F10) | A11y F1–F4, F6–F10 | axe-core and scripted keyboard checks against the page | All of these are in the page's HTML and CSS (`rabbit_ui()` in `main.py`). The audit ran in Chromium, but none of them are specific to one browser. |
+
+### 4. Browser
+
+| Bug | Sources | Found at this layer by | Notes |
+| --- | --- | --- | --- |
+| The `type=number` field's up and down arrows differ: Chromium shows them only on hover or focus, WebKit (faintly) and Firefox always | P1-8, Part 2 (Browser), Visual | Visual tests: the Chromium and WebKit baselines differ at the input | Cosmetic, and **the clearest example of a bug that only the browser can show**: the HTML is identical, and each engine draws its own control. The baselines are kept per browser for this reason. Playwright's WebKit is not Safari itself, which the README note is about, so the two may still differ. |
+| The scrollable code block can't be reached by keyboard in Safari at narrow widths | A11y F5 | Partly tested. At 375 px, Tab reaches the clipped code block in Chromium and Firefox. In WebKit it doesn't, but Tab doesn't reach the button either | The cause is in the UI (no `tabindex` on `<pre>`), but the failure only shows in browsers that don't make scroll areas focusable themselves. WebKit with default settings stops only at text fields, so the result doesn't separate F5 from that platform default. Still to check: Safari with Option+Tab or with "Press Tab to highlight each item" turned on. |
+
+### 5. Container
+
+| Bug | Sources | Found at this layer by | Notes |
+| --- | --- | --- | --- |
+| The `api` image must ship `rabbit.py` only so the UI can display it; the copies can drift | Part 2 (Container) | Not yet | A risk, not a current bug |
+| A new Python process per request: slow under load (30 parallel requests take 0.7–2.6 s, against ~300 ms normally) | Part 2 (Container), scratchbook load probe | Not yet | The black-box run measured the symptom. It doesn't need hosting to reproduce. |
+
+### 6. Hosting (Railway)
+
+| Bug | Sources | Found at this layer by | Notes |
+| --- | --- | --- | --- |
+| A trailing slash redirects from HTTPS to **plain HTTP**: `/rabbit/5/` → `307 http://…` | B6 | Only on the deployed URL: locally there's no HTTPS to lose | Found only at hosting, but the fix is probably in the container. uvicorn honours `X-Forwarded-Proto` only from trusted addresses (by default just 127.0.0.1) and otherwise builds `http://` redirects. That mechanism was reproduced locally. That Railway's edge connects from an untrusted address is inferred, not verified. The containers start uvicorn without `--forwarded-allow-ips`. |
+| `API_SECRET` not set: the default key `aaa` works | Part 2 (Hosting) | Post-deploy smoke test | Together with the key published in the page (UI), the API key protects nothing |
+| The compute service has no authentication and relies on the private network | Part 2 (Hosting) | Not yet | A risk, not a current bug |
+| Deploys are manual and not linked to git | Part 2 (Hosting) | Not yet | A process risk |
+
+### What the mapping shows
+
+- **Every xfail is at the logic layer.** The known-bug tests sit where the most serious bugs are, which matches the testing focus below. But the logic layer has only 7 of the 27 rows above.
+- **The API and UI layers have 12 rows (20 if each accessibility finding counts separately) and no known-bug tests.** Only one of them, the clipped code panel, needs a browser to find, and none needs a deployment. An in-process `TestClient` test and a static check of the page HTML would cover most of them cheaply.
+- **Higher layers hide lower-layer bugs.** API validation hides the overflow at 1474 and the odd results for 0, negative numbers and no argument. The pinned container hides the Python 3.14 crash. If a bug is masked from above, the only way to find it is to test the lower layer directly.
+- **The display bug is a UI bug, not a browser bug.** It can be found from the page's own code without a browser. A real-browser check still confirms what users see, but it isn't the only place to find the bug.
+- **Some bugs only show up in a browser.** The number field's arrows and the clipped code panel have no trace in the HTML or the script. They only appear once an engine draws the page. These are the bugs that justify browser-level tests such as screenshot comparison. They're cosmetic here, which is why the browser layer stays low focus. Even so, "low focus" doesn't mean "no tests": a few screenshots are the only way to see this layer at all.
+- **Only two bugs truly need hosting:** the HTTPS downgrade and the unset secret. Both are cheap to check in a post-deploy smoke test.
+
 ## Proposed testing focus
 
 ### Where to put exploratory testing
 
-1. **Logic, across the whole input range.** Compare results with an exact Fibonacci calculation for every `n` from 1 to 1473. It's cheap (a few minutes) and it's how the `n = 71` problem is found. Sampling a few values would likely miss it.
-2. **Browser and UI, with large values.** Compare what the UI shows with what the API returns. This is the only place to find the display problem.
+1. **Logic, across the whole input range.** Compare results with an exact Fibonacci calculation for every `n` from 1 to 1473. It's cheap (about 40 seconds when run on `rabbit.py` directly; 37 s measured) and it's how the `n = 71` problem is found. Sampling a few values would likely miss it.
+2. **UI, with large values.** Compare what the UI shows with what the API returns. The display problem can't be found through the API, only through the UI's own code: by running its script logic, or in a browser.
 3. **Runtime variation.** Run `rabbit.py` on other Python versions and operating systems. It shows how fragile the logic is, and why the container matters.
 
 ### Where to put automated tests, and what kind
@@ -98,17 +180,18 @@ These are real, but they're configuration checks that rarely change. A smoke tes
 | `rabbit.py` on the Python versions you might upgrade to | Container | Turns "works on my machine" into a known compatibility range before the base image changes. |
 | Boundaries `0`, `1`, `1473`, `1474` and one invalid type through the API | API | Keeps the three copies of the limits consistent |
 | Missing and wrong key return `401` | API | Cheap, and protects the one security control |
-| UI shows exactly the API's digits for a large `n` | Browser | The only test that finds display bugs. Expensive, so keep just one or two. |
+| UI shows exactly the API's digits for a large `n` | UI | The only test that finds the display bug. Running the page's script logic is cheap. Keep one real-browser check to confirm what users see. |
+| Screenshots of the page's main states at a desktop and a phone width, per browser engine | Browser | The only kind of test that sees rendering and layout: the clipped code panel and the differing number field. Keep it small, because screenshots are slow and every intended design change means updating the baselines. |
 | Post-deploy smoke test: one known value on the deployed URL | Hosting | Confirms the deployed version works and is wired up correctly |
 
 **If only five tests could stay:** the exhaustive logic check, the Python-version check, the API boundaries, the missing-key check, and one UI large-number check.
 
 ### What not to test, and why
 
-- **Many small known values through the API.** The existing pytest suite checks `n = 1 … 10` twice through the network. These tests are slow and can't find any of the important bugs. One known value is enough at the API level.
+- **Many small known values through the API.** The original pytest suite (`tests/`) requests `n = 1 … 10` through the network in two parametrised tests, and again in two sequence tests. These tests are slow and can't find any of the important bugs. One known value is enough at the API level.
 - **Generated, property-based testing through the API** (Schemathesis) beyond a single run. It is good at finding schema and status-code inconsistencies, such as the two error formats, but it knows nothing about Fibonacci, so it can't tell a wrong number from a right one.
 - **Hosting internals.** Railway's networking is the platform's responsibility. Test that the configuration is right, not that the platform works.
 
 ## Insight
 
-The original tests point at the layer that's easiest to reach (the API) and at the input range where everything works (`n` up to 10). The serious risks are at the two ends of the stack: the logic, where the numbers go wrong, and the browser, where correct numbers would be displayed wrong. Thinking in layers shows why tests that pass can still leave the most important risks untested.
+The original tests point at the layer that's easiest to reach (the API) and at the input range where everything works (`n` up to 10). The serious risks are at the two ends of the stack: the logic, where the numbers go wrong, and the UI, where correct numbers would be displayed wrong. Thinking in layers shows why tests that pass can still leave the most important risks untested.
