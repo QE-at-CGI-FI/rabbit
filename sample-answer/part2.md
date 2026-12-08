@@ -6,6 +6,18 @@ This is one possible answer. The reasoning matters more than the exact choices, 
 
 ![Architecture, risks and testing focus](architecture.drawio.png)
 
+| # | Layer | Known bugs | Tools showcased in this repo | Type of tool |
+| --- | --- | --- | --- | --- |
+| 1 | Logic | 7 | pytest on the script (`unit-tests/test_rabbit_script.py`)<br>ApprovalTests (`unit-tests/test_rabbit_approval.py`) | Unit tests, example-based (script in, stdout out)<br>Approval test (whole output compared with a reference file) |
+| 2 | API | 6 | FastAPI `TestClient` (`unit-tests/test_rabbit_service.py`)<br>pytest + requests (`tests/test_rabbit.py`)<br>Schemathesis (`tests/test_schemathesis.py`)<br>Bruno (`bruno/`)<br>REST Client (`rest-client/read.http`)<br>Swagger UI (`/docs`) | In-process component test<br>Example-based API tests over HTTP<br>Generative, property-based from the OpenAPI schema<br>Request collection with assertions (git-first)<br>Manual request sending<br>Manual exploration from the API docs |
+| 3 | UI | 7 (15 if each accessibility finding counts separately) | axe-core + playwright-cli (`a11y-audits/rabbit-ui/`) | Automated accessibility scan plus scripted keyboard and focus checks |
+| 4 | Browser | 2 | pytest-playwright + Pillow (`tests/test_ui_visual.py`), Chromium and WebKit | Visual regression (screenshot comparison per browser engine) |
+| 5 | Container | 2 | tox (`tox.ini`), Python 3.10–3.14<br>k6 (`k6/rabbit.js`)<br>Docker Compose (`docker-compose.yml`) | Runtime matrix: same tests on each Python version<br>Timing and two-simultaneous-users check<br>Local copy of the deployed environment |
+| 6 | Hosting | 4 | pytest, Bruno, REST Client and k6, pointed at the deployed URL (`BASE_URL`, Bruno's `deployed` environment) | The same tools, retargeted as a post-deploy smoke test |
+| | **Total** | **28** | | |
+
+Each known bug is counted once, in the lowest layer where a test can find it (see [Known bugs by layer](#known-bugs-by-layer)). Tools are listed under the layer they test, not the layer they send requests through: k6 calls the API, but what it measures is the cost of starting a Python process per request, and tox varies the Python version the container pins, which is how the Python 3.14 crash in the logic is found.
+
 The diagram source is [architecture.drawio](architecture.drawio). The PNG embeds the diagram too, so it can be opened and edited in draw.io directly.
 
 A request travels like this:
@@ -93,7 +105,8 @@ Sources:
 - **P1-x:** Part 1 observations ([part1.md](part1.md)).
 - **B-x:** the black-box bug report ([scratchbook/bugs.md](../scratchbook/bugs.md)).
 - **A11y F-x:** the accessibility audit ([a11y-audits/rabbit-ui/audit-summary.md](../a11y-audits/rabbit-ui/audit-summary.md)).
-- **xfail:** a known-bug test in `unit-tests/`. The API tests in `tests/` have no xfails.
+- **xfail:** a known-bug test in `unit-tests/`, or in `tests/test_schemathesis.py` for the API schema bugs.
+- **Schemathesis:** the generated tests in `tests/test_schemathesis.py`, run locally and against the deployed API.
 - **Visual:** the screenshot tests in `tests/test_ui_visual.py` (Chromium and WebKit, 1280 px and 375 px), plus follow-up checks in Chromium, WebKit and Firefox at 320, 375, 768 and 1280 px.
 
 Several sources often describe the same bug, so each row merges them.
@@ -114,10 +127,11 @@ Several sources often describe the same bug, so each row merges them.
 
 | Bug | Sources | Found at this layer by | Notes |
 | --- | --- | --- | --- |
-| Two error formats; range errors don't match the published schema; 401, 404 and 405 are undocumented | P1-4, B8 | Not yet. An in-process `TestClient` test would find it. | Schemathesis's response-schema check should also flag it (not run for this answer) |
+| Two error formats; range errors don't match the published schema; 401, 404 and 405 are undocumented | P1-4, B8, Schemathesis | xfail `test_range_error_body_matches_schema[0, 1474]` and `test_401_is_documented` | Schemathesis found both on its first run, from the schema alone. 404 and 405 aren't covered: the schema has one path and one method, so Schemathesis never requests others. |
+| The published schema doesn't state the accepted range: `n` is a plain `integer`, with no `minimum: 1` or `maximum: 1473` | Schemathesis | xfail `test_schema_states_the_accepted_range[0, 1474]` | **New, found by Schemathesis** ("API rejected schema-compliant request"). The limit is written in three places, but not in the one place that clients and generators read. A client built from the schema has no way to know that `1474` will be rejected. Declaring the bounds on the path parameter (FastAPI `Path(ge=1, le=1473)`) would also make FastAPI return range errors in its standard array format, which would fix the string-format part of the row above. |
 | Lenient parsing: `1_000` → 1000, `10_0` → 100, `1.0` → 1, `007`, `+5`, whitespace | P1-5, B7 | Not yet | FastAPI/pydantic integer parsing. `input` in the response echoes the reinterpreted value. |
 | With duplicate `X-API-Key` headers, the first one wins | B9 | Not yet | Starlette returns the first header. Reproduced against a local server (`aaa, bbb` passes the key check, `bbb, aaa` gets 401), so it doesn't need the hosting layer. |
-| Limits `1` and `1473` duplicated in three places | Part 2 (API) | `test_boundaries_accepted`, `test_out_of_range_rejected_without_running_script` (compute service) and the API boundary tests in `tests/` | A risk rather than a current bug. Nothing checks the UI's copy (`max="1473"`). |
+| Limits `1` and `1473` duplicated in three places (and missing from the schema, see above) | Part 2 (API) | `test_boundaries_accepted`, `test_out_of_range_rejected_without_running_script` (compute service) and the API boundary tests in `tests/` | A risk rather than a current bug. Nothing checks the UI's copy (`max="1473"`). |
 | Results up to 308 digits sent as JSON numbers | Part 2 (API) | `test_large_integer_result_is_preserved` (passing) | Correct at this layer. It becomes a bug only in clients that parse JSON numbers as floats (see UI below). |
 
 ### 3. UI (`rabbit-ui` page)
@@ -144,7 +158,7 @@ Several sources often describe the same bug, so each row merges them.
 | Bug | Sources | Found at this layer by | Notes |
 | --- | --- | --- | --- |
 | The `api` image must ship `rabbit.py` only so the UI can display it; the copies can drift | Part 2 (Container) | Not yet | A risk, not a current bug |
-| A new Python process per request: slow under load (30 parallel requests take 0.7–2.6 s, against ~300 ms normally) | Part 2 (Container), scratchbook load probe | Not yet | The black-box run measured the symptom. It doesn't need hosting to reproduce. |
+| A new Python process per request: slow under load (30 parallel requests take 0.7–2.6 s, against ~300 ms normally) | Part 2 (Container), scratchbook load probe | Not yet | The black-box run measured the symptom. It doesn't need hosting to reproduce. k6 found no new bugs: with two simultaneous users, the deployed API returned the same answers as with one user and was no slower (median ~300 ms). Response time is the same for `n = 1` and `n = 1473`, so starting the process costs more than the calculation does. The slowdown needs more than two users. |
 
 ### 6. Hosting (Railway)
 
@@ -157,8 +171,8 @@ Several sources often describe the same bug, so each row merges them.
 
 ### What the mapping shows
 
-- **Every xfail is at the logic layer.** The known-bug tests sit where the most serious bugs are, which matches the testing focus below. But the logic layer has only 7 of the 27 rows above.
-- **The API and UI layers have 12 rows (20 if each accessibility finding counts separately) and no known-bug tests.** Only one of them, the clipped code panel, needs a browser to find, and none needs a deployment. An in-process `TestClient` test and a static check of the page HTML would cover most of them cheaply.
+- **Most xfails are at the logic layer.** The known-bug tests sit where the most serious bugs are, which matches the testing focus below. But the logic layer has only 7 of the 28 rows above.
+- **The API and UI layers have 13 rows (21 if each accessibility finding counts separately).** Only the two schema bugs have known-bug tests (Schemathesis). Only one of the rest, the clipped code panel, needs a browser to find, and none needs a deployment. An in-process `TestClient` test and a static check of the page HTML would cover most of them cheaply.
 - **Higher layers hide lower-layer bugs.** API validation hides the overflow at 1474 and the odd results for 0, negative numbers and no argument. The pinned container hides the Python 3.14 crash. If a bug is masked from above, the only way to find it is to test the lower layer directly.
 - **The display bug is a UI bug, not a browser bug.** It can be found from the page's own code without a browser. A real-browser check still confirms what users see, but it isn't the only place to find the bug.
 - **Some bugs only show up in a browser.** The number field's arrows and the clipped code panel have no trace in the HTML or the script. They only appear once an engine draws the page. These are the bugs that justify browser-level tests such as screenshot comparison. They're cosmetic here, which is why the browser layer stays low focus. Even so, "low focus" doesn't mean "no tests": a few screenshots are the only way to see this layer at all.
@@ -189,7 +203,7 @@ Several sources often describe the same bug, so each row merges them.
 ### What not to test, and why
 
 - **Many small known values through the API.** The original pytest suite (`tests/`) requests `n = 1 … 10` through the network in two parametrised tests, and again in two sequence tests. These tests are slow and can't find any of the important bugs. One known value is enough at the API level.
-- **Generated, property-based testing through the API** (Schemathesis) beyond a single run. It is good at finding schema and status-code inconsistencies, such as the two error formats, but it knows nothing about Fibonacci, so it can't tell a wrong number from a right one.
+- **Generated, property-based testing through the API** (Schemathesis) beyond a single run. It is good at finding schema and status-code inconsistencies: on its first run it found the two error formats, the undocumented 401 and the missing range. But it knows nothing about Fibonacci, so it can't tell a wrong number from a right one.
 - **Hosting internals.** Railway's networking is the platform's responsibility. Test that the configuration is right, not that the platform works.
 
 ## Insight

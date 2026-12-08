@@ -120,7 +120,16 @@ Open `rest-client/read.http` in VS Code with the REST Client extension installed
 
 **Schemathesis**
 
-Property-based testing against the OpenAPI spec with Schemathesis:
+`tests/test_schemathesis.py` generates requests from the API's own `/openapi.json` and checks each response against the schema: no 5xx, documented status codes and content types, and that requests without a key are rejected. It uses the same `BASE_URL` as the other pytest tests:
+
+```bash
+pytest tests/test_schemathesis.py -rxX                                                  # local
+BASE_URL=https://api-production-d3790.up.railway.app pytest tests/test_schemathesis.py -rxX   # deployed
+```
+
+Three known defects show as `xfail`: 401 is not documented, range errors return `detail` as a string instead of the documented array, and the schema doesn't state that only 1..1473 is accepted. Each one has its own test, so it can't hide other failures. When one of them is fixed, its test reports XPASS and fails, as a reminder to remove the marker.
+
+Or run the Schemathesis CLI directly:
 `uvx schemathesis run http://localhost:8000/openapi.json --header "X-API-Key: aaa"`
 
 If you installed schemathesis
