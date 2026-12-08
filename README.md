@@ -84,6 +84,14 @@ UPDATE_SNAPSHOTS=1 pytest tests/test_ui_visual.py                   # accept an 
 
 When a screenshot doesn't match, the test writes the actual image and a diff (changed pixels in magenta) to `tests/ui-snapshots/__diff__/`.
 
+**Enter race test (UI)**
+
+`tests/test_ui_enter_race.py` types `10`, presses Enter, then types `3` and presses Enter while the first request is still running. It holds both `/rabbit/{n}` requests and answers them in an order it chooses, so it needs no deployment and no timing. Answering in order passes. Answering `3` before `10` is a strict `xfail`: the page shows `89` under a field that says `3`.
+
+```bash
+pytest tests/test_ui_enter_race.py -rxX --browser chromium --browser webkit --browser firefox
+```
+
 **Unit tests across Python versions (tox)**
 
 `tox.ini` runs `unit-tests/` on Python 3.10–3.14 and skips any version that isn't installed. With `tox-uv`, any missing interpreters are downloaded for you:
