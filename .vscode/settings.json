@@ -29,5 +29,10 @@
         "statusBar.debuggingForeground": "#e7e7e7",
         "statusBar.inactiveBackground": "#008080"
     },
-    "peacock.color": "teal"
+    "peacock.color": "teal",
+    "python.testing.pytestArgs": [
+        "unit-tests"
+    ],
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestEnabled": true
 }
