@@ -1,0 +1,282 @@
+{
+  "url": "https://api-production-d3790.up.railway.app/rabbit-ui",
+  "date": "2026-12-08",
+  "standard": "WCAG 2.2 AA",
+  "tools": {
+    "axe-core": "4.10.2",
+    "playwright-cli": "0.1.13",
+    "browser": "Chromium (playwright-cli default)"
+  },
+  "axe": {
+    "desktop_1280": {
+      "url": "https://api-production-d3790.up.railway.app/rabbit-ui",
+      "title": "Rabbit Explorer",
+      "axeVersion": "4.10.2",
+      "timestamp": "2026-12-08T18:11:57.832Z",
+      "counts": {
+        "violations": 2,
+        "incomplete": 1,
+        "passes": 19
+      },
+      "violations": [
+        {
+          "id": "landmark-one-main",
+          "impact": "moderate",
+          "help": "Document should have one main landmark",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/landmark-one-main?application=axeAPI",
+          "wcag": [],
+          "nodes": [
+            {
+              "target": "html",
+              "html": "<html lang=\"en\">",
+              "summary": "Fix all of the following:\n  Document does not have a main landmark"
+            }
+          ],
+          "nodeCount": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "help": "All page content should be contained by landmarks",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI",
+          "wcag": [],
+          "nodes": [
+            {
+              "target": "h1",
+              "html": "<h1>What does the rabbit return?</h1>",
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            },
+            {
+              "target": "p",
+              "html": "<p class=\"subtitle\">Enter a positive integer and discover what emerges from the burrow.</p>",
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            },
+            {
+              "target": ".card > h2",
+              "html": "<h2>Experiment</h2>",
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            },
+            {
+              "target": ".field-group > div:nth-child(1)",
+              "html": "<div>\n          <label for=\"n-input\">Input</label>\n          <input type=\"number\" id=\"n-input\" min=\"1\" max=\"1473\" placeholder=\"Enter a positive integer\">\n        </div>",
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            },
+            {
+              "target": ".field-group > div:nth-child(3)",
+              "html": "<div>\n          <label>Output</label>\n          <div class=\"output-box empty\" id=\"output\">\u2014</div>\n        </div>",
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            },
+            {
+              "target": ".code-card",
+              "html": "<div class=\"code-card\">",
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            }
+          ],
+          "nodeCount": 6
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+          "wcag": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "nodes": [
+            {
+              "target": "h1",
+              "html": "<h1>What does the rabbit return?</h1>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": "#run-btn",
+              "html": "<button id=\"run-btn\" onclick=\"runRabbit()\">Ask the rabbit</button>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "nodeCount": 2
+        }
+      ]
+    },
+    "reflow_320_extra": [
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "help": "Scrollable region must have keyboard access",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/scrollable-region-focusable?application=axeAPI",
+        "wcag": [
+          "wcag2a",
+          "wcag211",
+          "wcag213"
+        ],
+        "nodes": [
+          {
+            "target": "#code-display",
+            "html": "<pre id=\"code-display\">",
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          }
+        ],
+        "nodeCount": 1
+      }
+    ]
+  },
+  "findings": [
+    {
+      "id": "F2",
+      "sc": "4.1.3",
+      "title": "Result and error messages are not announced (no live region)",
+      "target": "#output",
+      "impact": "serious",
+      "userImpact": "IMPAIRS-USAGE",
+      "groups": [
+        "screen reader"
+      ],
+      "evidence": "#output has no role/aria-live; text changes to '34', 'Please enter a positive integer.', 'n is too large; ...' silently",
+      "effortH": 0.25,
+      "priority": 56.0
+    },
+    {
+      "id": "F3",
+      "sc": "1.4.11",
+      "title": "Input field boundary contrast 1.58:1 (needs 3:1)",
+      "target": "#n-input",
+      "impact": "serious",
+      "userImpact": "IMPAIRS-USAGE",
+      "groups": [
+        "low vision"
+      ],
+      "evidence": "border #3d3d5c on card #1e1e2e = 1.58:1; field bg #0f0f1a vs card ~1.15:1",
+      "effortH": 0.25,
+      "priority": 56.0
+    },
+    {
+      "id": "F4",
+      "sc": "1.4.3",
+      "title": "Empty/loading output text ('\u2014', '\u2026') contrast 1.83:1; placeholder #757575 4.13:1",
+      "target": "#output.empty",
+      "impact": "serious",
+      "userImpact": "IMPAIRS-USAGE",
+      "groups": [
+        "low vision"
+      ],
+      "evidence": "#3d3d5c on #0f0f1a = 1.83:1; axe skips punctuation-only text; ::placeholder rgb(117,117,117) on #0f0f1a = 4.13:1",
+      "effortH": 0.25,
+      "priority": 56.0
+    },
+    {
+      "id": "F5",
+      "sc": "2.1.1",
+      "title": "Code block scrolls horizontally at narrow widths but has no tabindex",
+      "target": "pre#code-display",
+      "impact": "serious",
+      "userImpact": "IMPAIRS-USAGE",
+      "groups": [
+        "keyboard/motor"
+      ],
+      "evidence": "axe scrollable-region-focusable at 320px. Chromium focuses scrollers itself; Safari does not",
+      "effortH": 0.25,
+      "priority": 56.0
+    },
+    {
+      "id": "F6",
+      "sc": "1.3.1",
+      "title": "'Output' <label> is not associated with anything",
+      "target": ".field-group label:not([for])",
+      "impact": "moderate",
+      "userImpact": "IMPAIRS-USAGE",
+      "groups": [
+        "screen reader"
+      ],
+      "evidence": "<label>Output</label> has no for=; #output is a plain div with no name",
+      "effortH": 0.25,
+      "priority": 32.0
+    },
+    {
+      "id": "F7",
+      "sc": "2.4.7",
+      "title": "Input focus indicator is a 1px border colour change only (outline: none)",
+      "target": "#n-input:focus",
+      "impact": "moderate",
+      "userImpact": "IMPAIRS-USAGE",
+      "groups": [
+        "keyboard/motor",
+        "low vision"
+      ],
+      "evidence": "focus-probe: indicator none-detected; border #3d3d5c -> #a78bfa (3.82:1 change), 1px",
+      "effortH": 0.25,
+      "priority": 32.0
+    },
+    {
+      "id": "F8",
+      "sc": "3.3.2",
+      "title": "Allowed range (1\u20131473) not stated; placeholder is the only instruction",
+      "target": "#n-input",
+      "impact": "moderate",
+      "userImpact": "IMPAIRS-USAGE",
+      "groups": [
+        "cognitive",
+        "screen reader"
+      ],
+      "evidence": "max=1473 only discoverable via error after submit; placeholder vanishes on typing",
+      "effortH": 0.25,
+      "priority": 32.0
+    },
+    {
+      "id": "F1",
+      "sc": "2.4.3",
+      "title": "Focus lost to <body> after activating 'Ask the rabbit' by keyboard",
+      "target": "#run-btn",
+      "impact": "serious",
+      "userImpact": "IMPAIRS-USAGE",
+      "groups": [
+        "keyboard/motor",
+        "screen reader"
+      ],
+      "evidence": "Focus button, press Enter: document.activeElement === BODY while and after the request (button gets disabled=true)",
+      "effortH": 0.5,
+      "priority": 28.0
+    },
+    {
+      "id": "F9",
+      "sc": "3.3.1",
+      "title": "Invalid input not flagged on the field (no aria-invalid / aria-describedby)",
+      "target": "#n-input",
+      "impact": "moderate",
+      "userImpact": "MINOR",
+      "groups": [
+        "screen reader"
+      ],
+      "evidence": "after 0 / 1474: aria-invalid=null, aria-describedby=null (error text itself is present)",
+      "effortH": 0.25,
+      "priority": 16.0
+    },
+    {
+      "id": "F10",
+      "sc": "best-practice",
+      "title": "No <main> landmark; all content outside landmarks",
+      "target": "body",
+      "impact": "moderate",
+      "userImpact": "MINOR",
+      "groups": [
+        "screen reader"
+      ],
+      "evidence": "axe landmark-one-main, region (6 nodes)",
+      "effortH": 0.25,
+      "priority": 16.0
+    }
+  ],
+  "resolvedIncomplete": [
+    {
+      "id": "color-contrast",
+      "targets": [
+        "h1",
+        "#run-btn"
+      ],
+      "result": "pass",
+      "note": "gradient endpoints computed: h1 6.99/7.48:1, button white 5.70/5.17:1"
+    }
+  ]
+}
