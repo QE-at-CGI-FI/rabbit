@@ -6,7 +6,7 @@ An exploratory API testing exercise. You get information through reference (some
 
 Deployed to Railway: two containers, one project
 
-UI: https://api-production-d3790.up.railway.app/rabbit-ui
+UI: 0
 
 API: https://api-production-d3790.up.railway.app (requires secret)
 
