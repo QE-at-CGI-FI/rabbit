@@ -1,153 +1,153 @@
-[job-id] 6973e15892ff41628f4e1ac34399f3d6
+[job-id] 4a3a9f12c0b44f8396df429598d0b8a8
 main.py core/ReplaceBinaryOperator_Div_Add 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] bc21a2ac8dcc469289e49e9bba5e05b4
+[job-id] 1c746f8b1f37465c8b44241bf469d586
 main.py core/ReplaceBinaryOperator_Div_Sub 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 3f200c1700d04ad3806c63798ccfa288
+[job-id] a71dda334565469f8cbf2030f5fc64af
 main.py core/ReplaceBinaryOperator_Div_Mul 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 6d9bb2b1d7a945fbb2061c787c5e1d88
+[job-id] 476dd161d1c944e6894ac8d1eb9f0d9b
 main.py core/ReplaceBinaryOperator_Div_FloorDiv 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 033e525b4bac420f93a9f05c86457342
+[job-id] 84a20b1331c64e2fa282bb11066e9871
 main.py core/ReplaceBinaryOperator_Div_Mod 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 675ea58f03fd4205becc3cc4d75c8c43
+[job-id] 0ece4b3d913e4c0eb2d31b2d4304e862
 main.py core/ReplaceBinaryOperator_Div_Pow 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 86d32426483648a4836f2c18e600421f
+[job-id] aac21da17d814d8385fcd5cc73e418cc
 main.py core/ReplaceBinaryOperator_Div_RShift 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 7070300d6ed942499d79abd9acb20795
+[job-id] 5c9b20029fe1429d9ed9dee207dcf14f
 main.py core/ReplaceBinaryOperator_Div_LShift 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 6119714389344ef8a33624056e85e329
+[job-id] 55fd3bdf43bb4a2d95d059b382b2e1b0
 main.py core/ReplaceBinaryOperator_Div_BitOr 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 8e3d0a608cef4fb6acc9132b8480d220
+[job-id] 98d003c258b8414cae4c1f9e86ca7e22
 main.py core/ReplaceBinaryOperator_Div_BitAnd 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] ff63bdcd8ff3465fa093c9575f388d19
+[job-id] 7f7783a88db04da4ad30f0f92c79360c
 main.py core/ReplaceBinaryOperator_Div_BitXor 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] e1e35ec30c344482a424a83e49a5e0cc
+[job-id] 39372029f1fc4432a9cfc521b2a09180
 main.py core/ReplaceComparisonOperator_NotEq_Eq 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 2b3428a722b14b169d67aee866daeb9e
+[job-id] c33a464a28bc40babde1c10728faa923
 main.py core/ReplaceComparisonOperator_NotEq_Lt 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 3827113531ef46d1bf6741662c490a5f
+[job-id] aeb92e34f9454de0835b071241c4f708
 main.py core/ReplaceComparisonOperator_NotEq_LtE 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 0acc2dab21cf4af3bd82b3b2df944d7f
+[job-id] e664a4a7582d4b98944ca6ed17408f6c
 main.py core/ReplaceComparisonOperator_NotEq_Gt 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] d31ebb020296442c873dfce1f503e6b1
+[job-id] 9202df1268de48ffb4b3aef57ad10b95
 main.py core/ReplaceComparisonOperator_NotEq_GtE 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 2a8f9e377ea24b8fa13a2d6136d371ef
+[job-id] 96631bba61d44ef680199acd094a4fc2
 main.py core/ReplaceComparisonOperator_NotEq_Is 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] d3b373972f524f9fb313c831ce287d6c
+[job-id] 5d1ff79cacda416f9cd266401e218631
 main.py core/ReplaceComparisonOperator_NotEq_IsNot 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] e1abe2f1587c4998ad8065c8f345aa53
+[job-id] 8efe19da42e547edb8faec24f5bb8793
 main.py core/ReplaceComparisonOperator_Lt_Eq 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] ff208cd781584a329494fa4d9971fff1
+[job-id] 6682188d3a6d4d62b74a2e422b352824
 main.py core/ReplaceComparisonOperator_Lt_NotEq 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 541b1b102c414c33a63aa8acfecdf6d3
+[job-id] c90849ff729242f984316fa2b45f7660
 main.py core/ReplaceComparisonOperator_Lt_LtE 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 0f53ab8e527a4f75b0a2f4fd7bbb1d83
+[job-id] 68c97851c5f149dd9176a18929602825
 main.py core/ReplaceComparisonOperator_Lt_Gt 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 8c218438eb3e4eb58d7681f384abb9fb
+[job-id] ef488523e79c48fca2682183faa9f66c
 main.py core/ReplaceComparisonOperator_Lt_GtE 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 855efeeccd0e4270aa365d4cb6fd0bc4
+[job-id] e307704943da4bc4b83b5c01eb2d20e7
 main.py core/ReplaceComparisonOperator_Gt_Eq 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 85967ca67e4a42ab85bc35858471fe9f
+[job-id] 0d6e4047a797466a9cdfc2d40e764e64
 main.py core/ReplaceComparisonOperator_Gt_NotEq 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 4f26022403854b73b7232918ead71cbc
+[job-id] bde6a3e20bfa4f909244c927401849d6
 main.py core/ReplaceComparisonOperator_Gt_Lt 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] d283cde16d2544498e24ef182ac01856
+[job-id] 278a7b8af4e5461482758080b725f172
 main.py core/ReplaceComparisonOperator_Gt_LtE 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] c815466aae8c4f2cb91f6ff73db8b0e1
+[job-id] 0463ece36b614510814885fe1a451519
 main.py core/ReplaceComparisonOperator_Gt_GtE 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 50cfea0cfd84490e9338e28a7e217477
+[job-id] b3cf9910247d43dfa237e6b141970fe7
 main.py core/AddNot 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 19f697ca6184433cad2c26dbca024458
+[job-id] f3a6394823c34b79bf91eba0941644cc
 main.py core/AddNot 1
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] ed9f14811d5942d2b5b12af839a6b0a5
+[job-id] f2f73d10324b49e8946b96eb4a42047b
 main.py core/AddNot 2
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 7ea019580294408cb7428d76248afb53
+[job-id] 481769a5c5174f4baf6728ce2546d440
 main.py core/ReplaceFalseWithTrue 0
-worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
-[job-id] da20641860a742deaf50da61e2f57fbd
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 5ea363322ca6423c818d77c19e23d7f1
 main.py core/ReplaceFalseWithTrue 1
-worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
-[job-id] b0b4886dcbd74cd8afeb97aba038c35f
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] f88da61b6a304b6b8e95b407cbcefcee
 main.py core/ExceptionReplacer 0
-worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
-[job-id] aa2e3f826c3841f8a3d672e9d244901b
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] f382366572dc403f8013533f727d9bcb
 main.py core/NumberReplacer 0
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 53092277506046deb2d9bc7363ef3f99
+[job-id] 17310ed2486846c9838952359f170aec
 main.py core/NumberReplacer 1
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] df2fd380e2ed4ac89638d226fec9010c
+[job-id] d0284ce934334e66a18f48eeb36d86bc
 main.py core/NumberReplacer 2
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 526eb4594eb140b2bab8f584f6737df4
+[job-id] 438903ec737a45f69257a5f1684d8d13
 main.py core/NumberReplacer 3
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 9af7da041e334e1ba505f6409fc6f475
+[job-id] 803cb9426e09486eafd799093f92ac44
 main.py core/NumberReplacer 4
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 2ed0f6a7a8414a328437d6c4d2851d94
+[job-id] f09bd897ef60468c9de9845a767f01ad
 main.py core/NumberReplacer 5
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] b4ce951857604339a0be7d004619320e
+[job-id] 827be70d3ef347f5b1e0633f3519062f
 main.py core/NumberReplacer 6
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 867a317cc7a441dcad5ff144e8a2768b
+[job-id] f3fe38480c6a4f53bd24622b773040aa
 main.py core/NumberReplacer 7
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] 1a1cabd4da064dbba19c6ef91e583136
+[job-id] b9b83e48c1634915b5f90ba20e9d4132
 main.py core/NumberReplacer 8
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] ea1fbff72bc3427e8f9755672d98eb6e
+[job-id] 1819d8dfc8664fc4993ac918b4725448
 main.py core/NumberReplacer 9
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
-[job-id] e437ecaf413d44e5b65011a78ae3f348
+[job-id] 5ba6ea8c71a14af7bbeaa57968a23acf
 main.py core/NumberReplacer 10
-worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
-[job-id] 01536b8b6cee44588c06f40b02b5b3a7
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 7ce87b27bf0a48b68c1a2873b6c37138
 main.py core/NumberReplacer 11
-worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
-[job-id] 106f81195ac44d7784dc2901a30521ed
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 30c873b4875a42468f946455224b8ddc
 main.py core/NumberReplacer 12
-worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
-[job-id] 36e3983ff0dd4adfa383a4f446cb462e
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 3780d5dfbd2f4fbbbb2b2b838e723c3a
 main.py core/NumberReplacer 13
-worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
-[job-id] 32d64465c0084ff09c9c5921ad74b076
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 56131c4c42944d1d937ce1e604a1815c
 main.py core/RemoveDecorator 0
-worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
-[job-id] 0eff5c6bff474d3fbc458c80674b27fa
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] 98a4240ecae542ecbaca6c2b9d8ff000
 main.py core/RemoveDecorator 1
 worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
 total jobs: 50
 complete: 50 (100.00%)
-surviving mutants: 8 (16.00%)
+surviving mutants: 0 (0.00%)

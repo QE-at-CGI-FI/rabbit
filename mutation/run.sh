@@ -2,7 +2,7 @@
 # Mutation testing with cosmic-ray.
 #
 # cosmic-ray edits source files in place, so each target runs on a throwaway
-# copy of the repo (tracked files, as they are in your working tree). Your
+# copy of the repo (your working tree, minus git-ignored files). Your
 # checkout is never modified. Reports land in mutation/reports/.
 #
 #   mutation/run.sh                    # all targets: rabbit_service, main, rabbit
@@ -22,7 +22,7 @@ for target in "$@"; do
 
   work=$(mktemp -d)
   trap 'rm -rf "$work"' EXIT
-  (cd "$ROOT" && git ls-files) | rsync -a --files-from=- "$ROOT/" "$work/"
+  (cd "$ROOT" && git ls-files --cached --others --exclude-standard) | rsync -a --files-from=- "$ROOT/" "$work/"
   cp "$config" "$work/cosmic-ray.toml"
 
   echo "== $target: $(cd "$work" && cosmic-ray init cosmic-ray.toml session.sqlite && cosmic-ray dump session.sqlite | wc -l | tr -d ' ') mutants"

@@ -178,10 +178,10 @@ mutation/run.sh rabbit_service     # one target (configs in mutation/*.toml)
 | Target | Tests used | Mutants | Run time |
 | --- | --- | --- | --- |
 | `rabbit_service.py` | `unit-tests/` | 44 | ~3 min |
-| `main.py` | `tests/test_rabbit.py` (starts both services per mutant) | 50 | |
+| `main.py` | `unit-tests/` (`test_main.py` stubs the compute service) | 50 | ~1.5 min |
 | `rabbit.py` | `unit-tests/` | 544 | |
 
-Reports are written to `mutation/reports/<target>.txt`, with an HTML version alongside that is not committed. Surviving mutants are listed in `mutation/survivors.md`.
+Reports are written to `mutation/reports/<target>.txt`, with an HTML version alongside that is not committed. Each report lists every mutant with its outcome; search for `SURVIVED`. The copy includes files you haven't committed yet, so new tests count right away.
 
 # Bugs and insights
 

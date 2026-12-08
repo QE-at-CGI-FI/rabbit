@@ -1,10 +1,10 @@
-# main.py: the public API. No unit tests cover it, so this uses the API tests,
-# which start both services locally (tests/conftest.py) for every mutant.
+# main.py: the public API. Killed by unit-tests/ (in-process TestClient with
+# the compute service stubbed, see unit-tests/test_main.py).
 [cosmic-ray]
 module-path = "main.py"
-timeout = 120.0
+timeout = 60.0
 excluded-modules = []
-test-command = "python -m pytest -x -q -p no:cacheprovider tests/test_rabbit.py"
+test-command = "python -m pytest -x -q -p no:cacheprovider unit-tests"
 
 [cosmic-ray.distributor]
 name = "local"
