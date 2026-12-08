@@ -104,6 +104,16 @@ cd bruno
 npx @usebruno/cli@4.3.0 run rabbit --env deployed   # or --env local
 ```
 
+**k6 (timing and two simultaneous users)**
+
+`k6/rabbit.js` is not a load test. First, one user asks for n = 1, 8, 70, 71, 500 and 1473 a few times, which gives a latency baseline for each n. Then two users ask at the same time for 20 s. Every answer must match the answer the API gave when one user asked alone, and the summary lists the solo and two-user latency for each n side by side. The latency thresholds are placeholders, because the API states no latency budget.
+
+```bash
+k6 run k6/rabbit.js                                               # local, http://localhost:8000
+k6 run -e BASE_URL=https://api-production-d3790.up.railway.app -e API_KEY=<secret> k6/rabbit.js
+k6 run -e TWO_USER_DURATION=60s -e SOLO_ROUNDS=10 k6/rabbit.js    # longer run
+```
+
 **REST Client**
 
 Open `rest-client/read.http` in VS Code with the REST Client extension installed. Uncomment the `@baseUrl` line for your target, then send requests with `Send Request`.
