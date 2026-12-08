@@ -75,6 +75,13 @@ BASE_URL=https://api-production-d3790.up.railway.app pytest tests/
 
 Open the `bruno/` folder as a collection in the Bruno app. Select the `local` or `deployed` environment from the environment switcher, then run the requests in the `rabbit/` folder.
 
+Or from the command line (CLI 4.x is needed — older versions can't parse the `settings` blocks the app writes):
+
+```bash
+cd bruno
+npx @usebruno/cli@4.3.0 run rabbit --env deployed   # or --env local
+```
+
 **REST Client**
 
 Open `rest-client/read.http` in VS Code with the REST Client extension installed. Uncomment the `@baseUrl` line for your target, then send requests with `Send Request`.

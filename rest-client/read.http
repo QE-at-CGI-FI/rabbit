@@ -2,8 +2,8 @@
 # Sequence: rabbit(n) = 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, ...
 # Switch target by changing @baseUrl below:
 
-@baseUrl = http://localhost:8000
-# @baseUrl = https://api-production-d3790.up.railway.app
+#@baseUrl = http://localhost:8000
+@baseUrl = https://api-production-d3790.up.railway.app
 
 ### rabbit(1) → 1
 GET {{baseUrl}}/rabbit/1
