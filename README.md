@@ -135,6 +135,54 @@ Or run the Schemathesis CLI directly:
 If you installed schemathesis
 `st run http://localhost:8000/openapi.json --header "X-API-Key: aaa" --report=junit`
 
+**Bombadil (property-based UI testing)**
+
+`bombadil/spec.ts` drives `/rabbit-ui` in headless Chrome with [Bombadil](https://github.com/antithesishq/bombadil). It types values into the field (mostly valid n, plus boundaries and forms like `1.9`, `1e3`, `12abc`), clears the field, clicks the button, presses Enter and reloads, in random order. After every step it checks the UI properties from `scratchbook/property-catalog.md`. To get the oracle, the spec wraps the page's `fetch` and records the raw API response, which keeps every digit of `result`.
+
+| Property | Scratchbook slug | Today |
+| --- | --- | --- |
+| `uiShowsApiResultExactly` | `ui-shows-api-result-exactly` | fails from n = 80 |
+| `uiShowsExactFibonacci` | `result-is-exact-fib-n-plus-1` | fails from n = 71 |
+| `uiSendsWhatWasTyped` | `ui-input-domain-matches-api` | fails: `1.9` sends 1, `5e3` sends 5 |
+| `apiKeyNotInPage` | `api-key-not-published-to-clients` | fails on the first page load |
+| `inRangeGetsIntegerResult` | `valid-range-returns-integer-result` | holds |
+| `outOfRangeShowsError` | `out-of-range-rejected-with-422` | holds |
+| `noServerErrors` | `no-client-input-causes-5xx` | holds |
+| `requestEventuallyCompletes` | `service-recovers-after-burst` | holds (15 s bound) |
+
+It also includes Bombadil's default properties, except `noHttpErrorCodes`, because the UI gets a 422 by design for n above 1473.
+
+```bash
+cd bombadil
+npm install                                                         # once; installs the Bombadil CLI
+npm test                                                            # local, http://localhost:8000, 2 minutes
+BASE_URL=https://api-production-d3790.up.railway.app npm test       # deployed
+TIME_LIMIT=10m npm test                                             # longer run
+npm run inspect                                                     # browse the last trace
+```
+
+The services must already be running (see "Run locally" or Docker). The run exits with code 2 while the known defects remain. The CLI prints a `--reproduce` command to replay the run.
+
+**Mutation testing (cosmic-ray)**
+
+Mutation testing makes small changes to the code (`!=` to `>`, `1473` to `1474`, `+` to `-`) and checks that some test fails for each change. A mutant that survives points to behaviour no test pins down.
+
+cosmic-ray is used instead of mutmut. mutmut skips decorated functions, which covers every FastAPI endpoint, and it never mutates module-level code, which is all of `rabbit.py`. cosmic-ray edits files in place, so `mutation/run.sh` runs each target on a temporary copy of the repo and leaves your checkout untouched.
+
+```bash
+pip install cosmic-ray
+mutation/run.sh                    # all targets: rabbit_service, main, rabbit
+mutation/run.sh rabbit_service     # one target (configs in mutation/*.toml)
+```
+
+| Target | Tests used | Mutants | Run time |
+| --- | --- | --- | --- |
+| `rabbit_service.py` | `unit-tests/` | 44 | ~3 min |
+| `main.py` | `tests/test_rabbit.py` (starts both services per mutant) | 50 | |
+| `rabbit.py` | `unit-tests/` | 544 | |
+
+Reports are written to `mutation/reports/<target>.txt`, with an HTML version alongside that is not committed. Surviving mutants are listed in `mutation/survivors.md`.
+
 # Bugs and insights
 
 - If you run rabbit.py natively on windows, it fails. It does not fail when dockerized to run in this deployment. Do you understand why?

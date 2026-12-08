@@ -1,0 +1,12 @@
+{
+  "name": "rabbit-bombadil",
+  "private": true,
+  "description": "Bombadil property tests for the rabbit UI",
+  "scripts": {
+    "test": "mkdir -p traces && bombadil browser test --headless --time-limit ${TIME_LIMIT:-2m} --output-path traces/run --output-path-overwrite ${BASE_URL:-http://localhost:8000}/rabbit-ui spec.ts",
+    "inspect": "bombadil browser inspect traces/run"
+  },
+  "devDependencies": {
+    "@antithesishq/bombadil": "0.8.1"
+  }
+}
