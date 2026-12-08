@@ -71,6 +71,15 @@ pytest tests/
 BASE_URL=https://api-production-d3790.up.railway.app pytest tests/
 ```
 
+**Unit tests across Python versions (tox)**
+
+`tox.ini` runs `unit-tests/` on Python 3.10–3.14 and skips any version that isn't installed. With `tox-uv`, any missing interpreters are downloaded for you:
+
+```bash
+uv tool run --with tox-uv tox            # all versions
+uv tool run --with tox-uv tox -e py312   # one version
+```
+
 **Bruno**
 
 Open the `bruno/` folder as a collection in the Bruno app. Select the `local` or `deployed` environment from the environment switcher, then run the requests in the `rabbit/` folder.

@@ -103,3 +103,13 @@ def test_matches_exact_oracle_above_70(n):
 @pytest.mark.xfail(strict=True, reason="BUG: n=1473 result is a float artefact, not the exact value")
 def test_1473_is_exact():
     assert output(1473) == rabbit_oracle(1473)
+
+
+@pytest.mark.xfail(
+    sys.version_info >= (3, 14), strict=True,
+    reason="BUG: crashes on Python 3.14+ (AttributeError: 'str' object has no attribute '__dict__')",
+)
+def test_runs_on_this_python_version():
+    proc = run(5)
+    assert proc.returncode == 0, proc.stderr
+    assert proc.stdout.strip() == "8"

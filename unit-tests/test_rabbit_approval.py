@@ -9,6 +9,7 @@ import subprocess
 import sys
 from pathlib import Path
 
+import pytest
 from approvaltests import Options
 from approvaltests.combination_approvals import verify_all_combinations
 from approvaltests.core.namer import Namer
@@ -38,6 +39,8 @@ def rabbit(n):
     return proc.stdout.strip()
 
 
+# Known bug (strict xfail: will alert when fixed)
+@pytest.mark.xfail(strict=True, reason="BUG: float precision in Binet's formula; wrong from n=71")
 def test_rabbit_matches_fibonacci_reference():
     verify_all_combinations(
         rabbit,
