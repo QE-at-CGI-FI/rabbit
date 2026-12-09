@@ -11,3 +11,5 @@ __pycache__/
 tests/ui-snapshots/__diff__/
 mutation/reports/*.html
 .DS_Store
+container-scan/reports/trivy-image-api.txt
+container-scan/reports/trivy-image-rabbit.txt

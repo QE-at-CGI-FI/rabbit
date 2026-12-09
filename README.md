@@ -193,6 +193,23 @@ Current survivors: none in `main.py` or `rabbit_service.py`. Eleven in `rabbit.p
 
 Reports are written to `mutation/reports/<target>.txt`, with an HTML version alongside that is not committed. Each report lists every mutant with its outcome; search for `SURVIVED`. The copy includes files you haven't committed yet, so new tests count right away.
 
+**Container checks (hadolint, Trivy)**
+
+These check how well and how securely the images are built, not what the code computes. hadolint lints the Dockerfiles. `trivy config` checks them for security misconfigurations, and `trivy image` scans the built images for known vulnerabilities (Debian packages and Python packages) and secrets.
+
+```bash
+brew install hadolint trivy
+container-scan/run.sh              # builds both images, writes container-scan/reports/
+```
+
+| Check | `Dockerfile` (api) | `Dockerfile.rabbit` |
+| --- | --- | --- |
+| hadolint | DL3013: pip versions not pinned | Same |
+| trivy config | DS-0002 (HIGH): no `USER`, runs as root. DS-0026 (LOW): no `HEALTHCHECK` | Same |
+| trivy image | 251 known vulnerabilities (54 HIGH, 0 CRITICAL), 7 HIGH with a fix available. No secrets | Same |
+
+Every vulnerability comes from the base image: a freshly pulled `python:3.12-slim` has exactly the same 251. The packages the Dockerfiles install (FastAPI, uvicorn, requests and their dependencies) have none. The 7 fixable HIGH are in OpenSSL and zstd, and a rebuild after the base image is updated, or an `apt-get upgrade` in the Dockerfile, removes them. Reports are written to `container-scan/reports/`; the full image scans are not committed, the `-fixable` versions are.
+
 # Bugs and insights
 
 - If you run rabbit.py natively on windows, it fails. It does not fail when dockerized to run in this deployment. Do you understand why?

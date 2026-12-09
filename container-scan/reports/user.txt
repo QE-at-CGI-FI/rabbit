@@ -1,0 +1,2 @@
+api: uid=0(root) gid=0(root) groups=0(root)
+rabbit: uid=0(root) gid=0(root) groups=0(root)
