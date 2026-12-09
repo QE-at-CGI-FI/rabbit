@@ -36,9 +36,27 @@ The six layers, from the inside out:
 | 3 | UI | The `rabbit-ui` page: HTML and JavaScript served by the API |
 | 4 | Browser | Where the UI runs: Chrome, Safari and so on. Number handling is the same in all of them; form controls and rendering differ. |
 | 5 | Container | Two `python:3.12-slim` images, which pin the Python version the logic runs on |
-| 6 | Hosting | Railway: public HTTPS endpoint, private network between the containers, environment variables |
+| 6 | Hosting | Railway: public HTTPS endpoint, private network between the containers, environment variables, and the logs it collects from both containers |
 
 Several of these were hard to see from the outside. From the black box you find the API, the UI and the browser. The logic is visible too, because the UI displays `rabbit.py`, but from outside you can't tell where it runs. The second container, the private network and the pinned Python version only become visible in the repository.
+
+## What isn't in this architecture
+
+What's missing from the architecture is worth talking about as much as what's in it. In most systems, **data** is the most valuable thing, and a large share of the testing protects its integrity. This system has almost none:
+
+| Not in this architecture | What that means here |
+| --- | --- |
+| Database or other persistence | Nothing is stored. Each request computes its answer from `n` and forgets it. No files are written and nothing is cached. |
+| User data | No accounts, sessions, cookies or personal data. The only identity is one shared API key, which is the same for every client. |
+| Application logs | The code logs nothing of its own. Logs do exist, but at the hosting layer: Railway collects stdout and stderr from both containers (uvicorn's access lines, container starts and stops, tracebacks) and keeps them for a limited time, so they're in the architecture picture under Hosting. They're what showed the sleeping rabbit service. Nobody designed them as a record: they hold no results, only the path, so they can't show whether an answer was right. |
+| Monitoring and alerting | No metrics and no alerts. A failure is noticed only when a user sees it. |
+| State between requests | Two requests can't affect each other through stored data. The Enter race is about the order the answers arrive in, not about shared state. |
+
+So the usual data questions have nothing to point at: nothing can be corrupted, lost in a restart, leaked from storage, migrated wrongly or restored from a bad backup. That's also why the sleeping rabbit service costs only one failed request: restarting a container loses nothing.
+
+The integrity question doesn't go away, it moves. **The only data this system produces is its answer**, so protecting data integrity here means checking that the answer is right and that every layer passes it on unchanged. That's where the serious bugs are: the logic computes wrong values from `n = 71`, and the UI changes correct values from `n = 80`. A data-centred tester looking for a database finds nothing to test. Asking "where could the data be damaged?" leads straight to the logic and the UI.
+
+Statelessness also makes testing cheaper: no test data to set up or clean up, tests can run in any order and in parallel, and the same `n` always gives the same answer. That's what makes the exhaustive check of every `n` from 1 to 1473 practical.
 
 ## How Part 1 inputs map to layers
 
@@ -197,7 +215,7 @@ These are in the layer tables' scope but aren't bugs today, so they aren't count
 - **Higher layers hide lower-layer bugs.** API validation hides the overflow at 1474 and the odd results for 0, negative numbers and no argument. The pinned container hides the Python 3.14 crash. If a bug is masked from above, the only way to find it is to test the lower layer directly.
 - **The display bug is a UI bug, not a browser bug.** It can be found from the page's own code without a browser. A real-browser check still confirms what users see, but it isn't the only place to find the bug.
 - **Some bugs only show up in a browser.** The number field's arrows and the clipped code panel have no trace in the HTML or the script. They only appear once an engine draws the page. These are the bugs that justify browser-level tests such as screenshot comparison. They're cosmetic here, which is why the browser layer stays low focus. Even so, "low focus" doesn't mean "no tests": a few screenshots are the only way to see this layer at all.
-- **Only three bugs truly need hosting:** the HTTPS downgrade, the unset secret and the sleeping rabbit service. All three can be checked by a post-deploy smoke test, but the sleeping service only shows up if the test runs after the system has been idle.
+- **Users meet every bug through hosting, but only three need hosting to be found:** the HTTPS downgrade, the unset secret and the sleeping rabbit service. All three can be checked by a post-deploy smoke test, but the sleeping service only shows up if the test runs after the system has been idle. Few as they are, these are among the most significant bugs for users: the connection can silently drop to plain HTTP, the API key protects nothing, and the first visitor after a quiet spell gets an error.
 
 ## Proposed testing focus
 

@@ -1,6 +1,6 @@
 <mxfile host="drawio">
   <diagram id="rabbit-architecture" name="Architecture and risks">
-    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1420" pageHeight="640" math="0" shadow="0">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1420" pageHeight="740" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -19,8 +19,8 @@
         </mxCell>
 
         <!-- Hosting -->
-        <mxCell id="hosting" value="&lt;b&gt;6. Hosting: Railway project&lt;/b&gt; (public HTTPS endpoint + private network)" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=none;strokeColor=#666666;verticalAlign=top;align=left;spacingLeft=10;fontSize=13;arcSize=4;" vertex="1" parent="1">
-          <mxGeometry x="280" y="60" width="1120" height="300" as="geometry" />
+        <mxCell id="hosting" value="&lt;b&gt;6. Hosting: Railway project&lt;/b&gt; (public HTTPS endpoint + private network + logs)" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=none;strokeColor=#666666;verticalAlign=top;align=left;spacingLeft=10;fontSize=13;arcSize=4;" vertex="1" parent="1">
+          <mxGeometry x="280" y="60" width="1120" height="400" as="geometry" />
         </mxCell>
 
         <!-- api container -->
@@ -56,42 +56,52 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
 
+        <!-- Logs -->
+        <mxCell id="logs" value="&lt;b&gt;Railway logs&lt;/b&gt;: stdout and stderr of both containers, kept by the platform for a limited time&lt;br&gt;uvicorn access lines (method, path, status), container start and stop, tracebacks. The code itself logs nothing." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="310" y="380" width="1070" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="" style="endArrow=block;html=1;rounded=0;dashed=1;strokeColor=#9673a6;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.187;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="apic" target="logs">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="" style="endArrow=block;html=1;rounded=0;dashed=1;strokeColor=#9673a6;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.743;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="rabbitc" target="logs">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <!-- Risk row -->
         <mxCell id="risklabel" value="&lt;b&gt;Risks per layer&lt;/b&gt; (colour = proposed testing focus)" style="text;html=1;align=left;verticalAlign=middle;fontSize=15;" vertex="1" parent="1">
-          <mxGeometry x="20" y="380" width="500" height="30" as="geometry" />
+          <mxGeometry x="20" y="480" width="500" height="30" as="geometry" />
         </mxCell>
 
         <mxCell id="r1" value="&lt;b&gt;1. Logic&lt;/b&gt;&lt;br&gt;&lt;div style=&quot;text-align:left&quot;&gt;• wrong results from n = 71 (float precision)&lt;br&gt;• overflow at n = 1474&lt;br&gt;• sequence off by one?&lt;br&gt;• depends on Python internals&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;verticalAlign=top;" vertex="1" parent="1">
-          <mxGeometry x="20" y="420" width="220" height="120" as="geometry" />
+          <mxGeometry x="20" y="520" width="220" height="120" as="geometry" />
         </mxCell>
         <mxCell id="r2" value="&lt;b&gt;2. API&lt;/b&gt;&lt;br&gt;&lt;div style=&quot;text-align:left&quot;&gt;• limits duplicated in 3 places&lt;br&gt;• two error formats&lt;br&gt;• lenient parsing (007, +5, 5.0)&lt;br&gt;• one shared key&lt;br&gt;• 308-digit JSON numbers&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;verticalAlign=top;" vertex="1" parent="1">
-          <mxGeometry x="250" y="420" width="220" height="120" as="geometry" />
+          <mxGeometry x="250" y="520" width="220" height="120" as="geometry" />
         </mxCell>
         <mxCell id="r3" value="&lt;b&gt;3. UI&lt;/b&gt;&lt;br&gt;&lt;div style=&quot;text-align:left&quot;&gt;• res.json(): rounded digits from n = 80&lt;br&gt;• exponent notation from n = 102&lt;br&gt;• key in page source&lt;br&gt;• parseInt: 1.9 → 1&lt;br&gt;• shows the answer (source code)&lt;br&gt;• layout and fonts&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;verticalAlign=top;" vertex="1" parent="1">
-          <mxGeometry x="480" y="420" width="220" height="120" as="geometry" />
+          <mxGeometry x="480" y="520" width="220" height="120" as="geometry" />
         </mxCell>
         <mxCell id="r4" value="&lt;b&gt;4. Browser&lt;/b&gt;&lt;br&gt;&lt;div style=&quot;text-align:left&quot;&gt;• number field differs by browser&lt;br&gt;• Safari: code block not keyboard-scrollable&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;verticalAlign=top;" vertex="1" parent="1">
-          <mxGeometry x="710" y="420" width="220" height="120" as="geometry" />
+          <mxGeometry x="710" y="520" width="220" height="120" as="geometry" />
         </mxCell>
         <mxCell id="r5" value="&lt;b&gt;5. Container&lt;/b&gt;&lt;br&gt;&lt;div style=&quot;text-align:left&quot;&gt;• Python version pins behaviour: rabbit.py fails on 3.14&lt;br&gt;• api image must ship rabbit.py for the UI&lt;br&gt;• a subprocess per request&lt;br&gt;• both images run as root&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;verticalAlign=top;" vertex="1" parent="1">
-          <mxGeometry x="940" y="420" width="220" height="120" as="geometry" />
+          <mxGeometry x="940" y="520" width="220" height="120" as="geometry" />
         </mxCell>
         <mxCell id="r6" value="&lt;b&gt;6. Hosting&lt;/b&gt;&lt;br&gt;&lt;div style=&quot;text-align:left&quot;&gt;• API_SECRET not set: default key works&lt;br&gt;• internal service reachable only privately&lt;br&gt;• manual deploys, not linked to git&lt;br&gt;• rabbit sleeps when idle: first request fails&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;verticalAlign=top;" vertex="1" parent="1">
-          <mxGeometry x="1170" y="420" width="230" height="120" as="geometry" />
+          <mxGeometry x="1170" y="520" width="230" height="120" as="geometry" />
         </mxCell>
 
         <!-- Legend -->
         <mxCell id="lg1" value="High focus" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" vertex="1" parent="1">
-          <mxGeometry x="20" y="570" width="110" height="30" as="geometry" />
+          <mxGeometry x="20" y="670" width="110" height="30" as="geometry" />
         </mxCell>
         <mxCell id="lg2" value="Medium focus" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
-          <mxGeometry x="140" y="570" width="110" height="30" as="geometry" />
+          <mxGeometry x="140" y="670" width="110" height="30" as="geometry" />
         </mxCell>
         <mxCell id="lg3" value="Low focus" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
-          <mxGeometry x="260" y="570" width="110" height="30" as="geometry" />
+          <mxGeometry x="260" y="670" width="110" height="30" as="geometry" />
         </mxCell>
         <mxCell id="lgnote" value="Layer numbers match part2.md." style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontColor=#666666;" vertex="1" parent="1">
-          <mxGeometry x="390" y="570" width="400" height="30" as="geometry" />
+          <mxGeometry x="390" y="670" width="400" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>

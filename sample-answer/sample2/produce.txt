@@ -1,0 +1,5 @@
+Part 2: What to produce
+
+An architecture sketch: a diagram or a list of layers and the connections between them.
+A risk map: the main risks of each layer.
+A testing focus proposal: where to test, with which kind of test, and the reasoning behind each choice. The reasoning matters more than the choice itself.
