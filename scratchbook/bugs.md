@@ -1,7 +1,7 @@
 ---
 sut_path: https://api-production-d3790.up.railway.app
 commit: unknown (deployed build, observed black-box; no source consulted)
-updated: 2026-12-08
+updated: 2026-12-09
 external_references: []
 ---
 
@@ -29,6 +29,8 @@ Severity is the analyst's judgment, from the user's point of view:
 | B8 | Error bodies don't match the published schema | Medium | API | [error-bodies-match-published-schema](properties/error-bodies-match-published-schema.md) |
 | B9 | With duplicate key headers, the first wins | Low | API | [ambiguous-key-headers-rejected](properties/ambiguous-key-headers-rejected.md) |
 | B10 | UI silently truncates the typed input | Medium | UI | [ui-input-domain-matches-api](properties/ui-input-domain-matches-api.md) |
+| B11 | Error responses reveal the internal rabbit service | Medium | API, UI | Error text seen in the UI on 2026-12-09 |
+| B12 | First request after idle fails while rabbit wakes up | Medium | API, UI, Hosting | Railway logs for the rabbit service |
 
 ---
 
@@ -234,17 +236,60 @@ curl -s -o /dev/null -w "%{http_code}\n" -H "X-API-Key: bbb" -H "X-API-Key: aaa"
 
 **How verified:** by replaying the page's script logic in Node.js. In a real browser, the `type=number` field may block some values (such as `12abc`) before the script sees them. This is not yet verified in a browser.
 
+## B11: Error responses reveal the internal rabbit service
+
+**Severity:** Medium. A security exposure, but the revealed service can't be reached from the internet.
+
+**Steps:** trigger any failure in the call from the API to the rabbit service. B12 does this reliably: open `$B/rabbit-ui` after the system has been idle for about 10 minutes and press **Ask the rabbit**.
+
+**Expected:** a generic error, such as 502 or 503 with "rabbit service unavailable". The details stay in the server logs.
+
+**Actual:** `500` with the raw exception text as `detail`:
+
+```
+HTTPConnectionPool(host='rabbit.railway.internal', port=8080): Max retries exceeded with url: /compute/1 (Caused by NewConnectionError("HTTPConnection(host='rabbit.railway.internal', port=8080): Failed to establish a new connection: [Errno 111] Connection refused"))
+```
+
+**Impact:** the response gives away the internal architecture: a second service, its private hostname, port and endpoint path, and that the API uses `python-requests`. The README describes the rabbit service as not exposed.
+
+**Cause (confirmed in source):** `main.py` turns every `requests.RequestException` into `HTTPException(status_code=500, detail=str(exc))`.
+
+**Note:** the 500 is also undocumented in the OpenAPI document (see B8).
+
+## B12: The first request after idle fails while rabbit wakes up
+
+**Severity:** Medium. A user who arrives after a quiet period gets an error instead of an answer, and the next try works.
+
+**Steps:** leave the system idle for at least 10 minutes, then call `$B/rabbit/1` (or use the UI). Call it again right after.
+
+**Expected:** both requests return 200, the first possibly slower.
+
+**Actual:** the first request returns 500 with "Connection refused" (the B11 message). The second returns `{"input":1,"result":1}`.
+
+**Evidence (Railway logs, rabbit service):** the container stops 5 to 10 minutes after its last request and starts again on the next one, with no new deployment:
+
+| Last request (UTC) | Stopping Container | Starting Container |
+| --- | --- | --- |
+| 2026-12-08 18:16:58 | 18:24:21 | 18:48:39 |
+| 2026-12-08 18:49:16 | 18:54:48 | 18:58:59 |
+| 2026-12-08 19:05:16 | 19:15:32 | 19:21:27 |
+| 2026-12-08 19:22:17 | 19:30:49 | 2026-12-09 06:15:07 |
+
+**Likely cause:** Railway's Serverless (App Sleeping) setting on the rabbit service. Traffic over the private network wakes the container, but the API's request arrives before uvicorn is listening on port 8080. The API doesn't retry. Whether the setting is on has not been checked in the dashboard yet.
+
+**Possible fixes:** turn off Serverless for the rabbit service, or have the API retry connection errors with backoff for 10 to 15 seconds.
+
 ---
 
 ## Not bugs (checked and behaving well)
 
 - Every way of omitting or faking the key gets 401, and the response is the same for every `n`. Tried: missing, empty, wrong, case-changed, in the query string, `Authorization: Bearer`.
-- No input produced a 5xx, including a 5000-digit `n`, a NUL byte and non-ASCII digits.
+- No input produced a 5xx, including a 5000-digit `n`, a NUL byte and non-ASCII digits. The 500s in B11 and B12 come from the service being idle, not from the input.
 - Repeated and parallel requests (30 at a time) return identical bodies.
 - Boundaries are enforced: 0 → 422, 1 → 200, 1473 → 200, 1474 → 422.
 
 ## Observations (not filed as bugs)
 
 - `OPTIONS` returns 405 and there are no CORS headers, so cross-origin browser clients can't call the API. This matters only if such clients are intended.
-- The first request of the session took 3.5 s, against a steady state of ~300 ms. This is possibly a cold start.
+- The first request of the session took 3.5 s, against a steady state of ~300 ms. This is possibly a cold start; see B12.
 - The 1473 limit sits just below the point where the float calculation overflows, so it looks like a technical ceiling rather than a product rule.

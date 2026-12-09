@@ -13,8 +13,8 @@ This is one possible answer. The reasoning matters more than the exact choices, 
 | 3 | UI | 8 | axe-core + playwright-cli (`a11y-audits/rabbit-ui/`)<br>Bombadil (`bombadil/spec.ts`) | Automated accessibility scan plus scripted keyboard and focus checks<br>Generative, property-based UI testing in a real browser (random typing, clicks, Enter and reloads, checked against the raw API responses) |
 | 4 | Browser | 2 | pytest-playwright + Pillow (`tests/test_ui_visual.py`), Chromium and WebKit | Visual regression (screenshot comparison per browser engine) |
 | 5 | Container | 1 | tox (`tox.ini`), Python 3.10–3.14<br>k6 (`k6/rabbit.js`)<br>Docker Compose (`docker-compose.yml`) | Runtime matrix: same tests on each Python version<br>Timing and two-simultaneous-users check<br>Local copy of the deployed environment |
-| 6 | Hosting | 2 | pytest, Bruno, REST Client and k6, pointed at the deployed URL (`BASE_URL`, Bruno's `deployed` environment) | The same tools, retargeted as a post-deploy smoke test |
-| | **Total** | **24** | | |
+| 6 | Hosting | 3 | pytest, Bruno, REST Client and k6, pointed at the deployed URL (`BASE_URL`, Bruno's `deployed` environment) | The same tools, retargeted as a post-deploy smoke test |
+| | **Total** | **25** | | |
 
 Each known bug is counted once, in the lowest layer where a test can find it (see [Known bugs by layer](#known-bugs-by-layer)). Other symptoms of a bug already counted are merged into its row, and risks that aren't bugs today are listed separately and not counted (see [Risks, not counted](#risks-not-counted)). Tools are listed under the layer they test, not the layer they send requests through: k6 calls the API, but what it measures is the cost of starting a Python process per request, and tox varies the Python version the container pins, which is how the Python 3.14 crash in the logic is found. Mutation testing tests the tests rather than the system, so it belongs to the layer whose code it changes: logic and API. It can't reach the other layers. The UI's HTML and JavaScript live inside a Python string in `main.py`, which cosmic-ray leaves alone, and the browser, container and hosting layers have no Python code to change.
 
@@ -94,6 +94,7 @@ Several of these were hard to see from the outside. From the black box you find 
 - `API_SECRET` appears not to be set on Railway: the default key `aaa` works on the deployed API.
 - The compute service has no authentication and relies on the private network to stay unreachable.
 - Deployment is manual (`railway up`) and not linked to git, so what's deployed may differ from what's in the repository.
+- The rabbit service stops when idle and starts again on the next request. That first request fails, because the API doesn't wait or retry.
 
 These are real, but they're configuration checks that rarely change. A smoke test after deployment covers most of them.
 
@@ -133,7 +134,7 @@ Several sources often describe the same bug, so each row merges them.
 | The published schema doesn't state the accepted range: `n` is a plain `integer`, with no `minimum: 1` or `maximum: 1473` | Schemathesis | xfail `test_schema_states_the_accepted_range[0, 1474]` | **New, found by Schemathesis** ("API rejected schema-compliant request"). The limit is written in three places, but not in the one place that clients and generators read. A client built from the schema has no way to know that `1474` will be rejected. Declaring the bounds on the path parameter (FastAPI `Path(ge=1, le=1473)`) would also make FastAPI return range errors in its standard array format, which would fix the string-format part of the row above. |
 | Lenient parsing: `1_000` → 1000, `10_0` → 100, `1.0` → 1, `007`, `+5`, whitespace | P1-5, B7 | Not yet | FastAPI/pydantic integer parsing. `input` in the response echoes the reinterpreted value. |
 | With duplicate `X-API-Key` headers, the first one wins | B9 | Not yet | Starlette returns the first header. Reproduced against a local server (`aaa, bbb` passes the key check, `bbb, aaa` gets 401), so it doesn't need the hosting layer. |
-| When the compute service fails, the public API's 500 response leaks the internal URL and the exception chain: `HTTPConnectionPool(host='rabbit.railway.internal', port=8080): Max retries exceeded with url: /compute/5 (Caused by NameResolutionError(...))` | Mutation | xfail `test_500_does_not_leak_internal_url` (`TestClient` with the compute service stubbed) | **New, found by mutation testing.** In `main.py`, mutants that changed the `except requests.RequestException` branch, its status code 500 and the upstream `timeout=10` all survived: no test makes the compute service fail. Following that gap up showed `detail=str(exc)`. A 5xx from the compute service leaks its URL the same way (`500 Server Error ... for url: http://rabbit.railway.internal:8080/compute/5`). The black-box run saw no 5xx at all, so it couldn't find this. |
+| When the compute service fails, the public API's 500 response leaks the internal URL and the exception chain: `HTTPConnectionPool(host='rabbit.railway.internal', port=8080): Max retries exceeded with url: /compute/5 (Caused by NameResolutionError(...))` | Mutation, B11 | xfail `test_500_does_not_leak_internal_url` (`TestClient` with the compute service stubbed) | **New, found by mutation testing.** In `main.py`, mutants that changed the `except requests.RequestException` branch, its status code 500 and the upstream `timeout=10` all survived: no test makes the compute service fail. Following that gap up showed `detail=str(exc)`. A 5xx from the compute service leaks its URL the same way (`500 Server Error ... for url: http://rabbit.railway.internal:8080/compute/5`). The black-box run saw no 5xx at all, so it couldn't find this. Later a user saw it in the deployed UI, when the sleeping rabbit service (Hosting) refused the connection: `HTTPConnectionPool(host='rabbit.railway.internal', port=8080): ... [Errno 111] Connection refused`. |
 
 ### 3. UI (`rabbit-ui` page)
 
@@ -167,6 +168,7 @@ Several sources often describe the same bug, so each row merges them.
 | --- | --- | --- | --- |
 | A trailing slash redirects from HTTPS to **plain HTTP**: `/rabbit/5/` → `307 http://…` | B6 | Only on the deployed URL: locally there's no HTTPS to lose | Found only at hosting, but the fix is probably in the container. uvicorn honours `X-Forwarded-Proto` only from trusted addresses (by default just 127.0.0.1) and otherwise builds `http://` redirects. That mechanism was reproduced locally. That Railway's edge connects from an untrusted address is inferred, not verified. The containers start uvicorn without `--forwarded-allow-ips`. |
 | `API_SECRET` not set: the default key `aaa` works | Part 2 (Hosting) | Post-deploy smoke test | Together with the key published in the page (UI), the API key protects nothing |
+| The rabbit service stops when idle, and the first request after that fails with a 500 ("Connection refused") | B12 | Railway logs: the container stops 5–10 minutes after its last request and starts on the next one, with no new deployment. A user first saw it in the deployed UI. No test yet. | Likely Railway's Serverless (App Sleeping) setting on the rabbit service; not yet confirmed in the dashboard. The private-network request wakes the container, but arrives before uvicorn listens on 8080, and the API doesn't retry. The second try works. Locally both containers run all the time, so it needs hosting to show up. A smoke test finds it only if it runs after an idle period. The 500 it produces is also how the leaked internal URL (API) reached a real user. |
 
 ### Risks, not counted
 
@@ -182,12 +184,12 @@ These are in the layer tables' scope but aren't bugs today, so they aren't count
 
 ### What the mapping shows
 
-- **Most xfails are at the logic layer.** The known-bug tests sit where the most serious bugs are, which matches the testing focus below. But the logic layer has only 6 of the 24 bugs above.
+- **Most xfails are at the logic layer.** The known-bug tests sit where the most serious bugs are, which matches the testing focus below. But the logic layer has only 6 of the 25 bugs above.
 - **The API and UI layers have 13 bugs (21 if each accessibility finding counts separately).** The two schema bugs have known-bug tests (Schemathesis), and Bombadil now fails on four UI bugs: the display mismatch, the published key, `parseInt` truncation and, through the display, the precision bug. Only the clipped code panel needs a browser to find. The Enter race first showed up only on the deployed site, but a UI test that controls the response timing finds it without one. An in-process `TestClient` test and a static check of the page HTML would cover most of them cheaply.
 - **Higher layers hide lower-layer bugs.** API validation hides the overflow at 1474 and the odd results for 0, negative numbers and no argument. The pinned container hides the Python 3.14 crash. If a bug is masked from above, the only way to find it is to test the lower layer directly.
 - **The display bug is a UI bug, not a browser bug.** It can be found from the page's own code without a browser. A real-browser check still confirms what users see, but it isn't the only place to find the bug.
 - **Some bugs only show up in a browser.** The number field's arrows and the clipped code panel have no trace in the HTML or the script. They only appear once an engine draws the page. These are the bugs that justify browser-level tests such as screenshot comparison. They're cosmetic here, which is why the browser layer stays low focus. Even so, "low focus" doesn't mean "no tests": a few screenshots are the only way to see this layer at all.
-- **Only two bugs truly need hosting:** the HTTPS downgrade and the unset secret. Both are cheap to check in a post-deploy smoke test.
+- **Only three bugs truly need hosting:** the HTTPS downgrade, the unset secret and the sleeping rabbit service. All three can be checked by a post-deploy smoke test, but the sleeping service only shows up if the test runs after the system has been idle.
 
 ## Proposed testing focus
 
@@ -207,7 +209,7 @@ These are in the layer tables' scope but aren't bugs today, so they aren't count
 | Missing and wrong key return `401` | API | Cheap, and protects the one security control |
 | UI shows exactly the API's digits for a large `n` | UI | The only test that finds the display bug. Running the page's script logic is cheap. Keep one real-browser check to confirm what users see. |
 | Screenshots of the page's main states at a desktop and a phone width, per browser engine | Browser | The only kind of test that sees rendering and layout: the clipped code panel and the differing number field. Keep it small, because screenshots are slow and every intended design change means updating the baselines. |
-| Post-deploy smoke test: one known value on the deployed URL | Hosting | Confirms the deployed version works and is wired up correctly |
+| Post-deploy smoke test: one known value on the deployed URL, run again after the system has been idle | Hosting | Confirms the deployed version works and is wired up correctly. The run after idle catches the first-request failure from the sleeping rabbit service. |
 
 **If only five tests could stay:** the exhaustive logic check, the Python-version check, the API boundaries, the missing-key check, and one UI large-number check.
 
